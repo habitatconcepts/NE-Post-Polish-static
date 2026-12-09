@@ -1,6 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Mailbox installation across northern Rhode Island, nearby MA & northeastern CT. NE Post & Polish: fixed-price mailbox replacement, refresh & storm-recovery installs. USPS-compliant, old unit hauled away." />
+<link rel="icon" href="favicon.ico" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
+<title>NE Post &amp; Polish — Mailbox Installation in Rhode Island</title>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZGXVJ3E1ZN"></script>
 <script>
@@ -10,496 +17,2080 @@
 
   gtag('config', 'G-ZGXVJ3E1ZN');
 </script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mailbox Installation in Rhode Island | NE Post &amp; Polish</title>
-<meta name="description" content="Mailbox installation across northern Rhode Island, nearby MA & northeastern CT. NE Post & Polish: fixed-price mailbox replacement, refresh & storm-recovery installs. USPS-compliant, old unit hauled away.">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500;1,6..72,600&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"NE Post & Polish","description":"Mailbox installation, replacement, refresh, and storm-recovery installs. Fixed prices, USPS-compliant, old unit hauled away.","url":"https://postandpolish.org","telephone":"+1-401-696-6857","email":"Nepostandpolish@gmail.com","priceRange":"$349 - $899","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},"areaServed":["Burrillville, RI","Lincoln, RI","Greenville, RI","North Smithfield, RI","Woonsocket, RI","Douglas, MA","Uxbridge, MA","Northbridge, MA","Bellingham, MA","Putnam, CT","Brooklyn, CT","Thompson, CT","Danielson, CT","Killingly, CT"]}
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "NE Post & Polish",
+  "description": "Mailbox installation, replacement, and storm-recovery installs. Fixed prices, installed to USPS guidelines, old unit hauled away.",
+  "telephone": "+1-401-696-6857",
+  "email": "Nepostandpolish@gmail.com",
+  "priceRange": "$200 - $899",
+  "openingHours": "Mo-Su 00:00-24:00",
+  "founder": { "@type": "Person", "name": "Steven Fox" },
+  "areaServed": [
+    "Burrillville, RI", "Lincoln, RI", "Greenville, RI", "North Smithfield, RI", "Woonsocket, RI",
+    "Douglas, MA", "Uxbridge, MA", "Northbridge, MA", "Bellingham, MA",
+    "Putnam, CT", "Brooklyn, CT", "Thompson, CT", "Danielson, CT", "Killingly, CT"
+  ]
+}
 </script>
-<link rel="icon" href="favicon.ico">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<style>
+  /* ============ DESIGN SYSTEM — one token set, applied everywhere ============
+     Spacing scale:  --sp-1 8 · --sp-2 16 · --sp-3 24 · --sp-4 32 · --sp-5 48 · --sp-6 72
+     Type scale:     display / h2 / card title / body / small — nothing else
+     Components:     ONE card, ONE primary button, ONE secondary button,
+                     ONE photo frame (4/3, cover, same radius + hairline)      */
+  :root{
+    --bg:#FBFAF6; --surface:#FFFFFF; --surface-2:#F1EFE7;
+    --ink:#1D2420; --muted:#57645B; --line:#E4DFCE;
+    --green:#1E4634; --green-deep:#122E21; --green-soft:#EAF1EA;
+    --copper:#A05E1F; --copper-bright:#C07F33;
+    --red:#B3402A;
+    --sp-1:8px; --sp-2:16px; --sp-3:24px; --sp-4:32px; --sp-5:48px; --sp-6:72px;
+    --fs-display:clamp(2.6rem,8.5vw,4rem);
+    --fs-h2:clamp(1.85rem,4.6vw,2.5rem);
+    --fs-card:1.3rem;
+    --fs-body:1rem;
+    --fs-small:.9rem;
+    --card-bg:var(--surface); --card-border:1px solid var(--line);
+    --card-radius:16px; --card-pad:24px;
+    --card-shadow:0 8px 24px rgba(18,46,33,.07);
+    --photo-ratio:4/3; --photo-radius:12px;
+    --shadow:0 10px 30px rgba(18,46,33,.10);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#11150F; --surface:#1A1F1A; --surface-2:#22281F;
+      --ink:#EEF1E9; --muted:#A9B5A6; --line:#333B30;
+      --green:#2E6B4C; --green-deep:#0D2016; --green-soft:#1D2B20;
+      --copper:#D29A52; --copper-bright:#DFA95E;
+      --card-shadow:0 8px 24px rgba(0,0,0,.4);
+      --shadow:0 10px 30px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:var(--fs-body);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:var(--green)}
+  @media (prefers-color-scheme: dark){ a{color:var(--copper-bright)} }
+  h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:600;line-height:1.12;margin:0}
+  h1 em,h2 em{font-style:italic;color:var(--copper)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  /* Sections: one rhythm, separated by spacing + alternating backgrounds, never lines */
+  section{padding:var(--sp-6) 0}
+  @media(max-width:640px){ section{padding:56px 0} }
+  .band-white{background:var(--surface)}
+  .band-tint{background:var(--surface-2)}
+  .kicker{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--copper);margin:0 0 10px}
+  .sec-head{max-width:640px;margin-bottom:var(--sp-4)}
+  .sec-head h2{font-size:var(--fs-h2)}
+  .sec-head p{color:var(--muted);margin:12px 0 0}
+  /* ONE card component — Available Now, What We Do, Pricing, Work, Landlords,
+     steps, FAQ, form and wheel panels are all this same card */
+  .card-x{background:var(--card-bg);border:var(--card-border);border-radius:var(--card-radius);box-shadow:var(--card-shadow);padding:var(--card-pad)}
+  /* ONE photo frame for all photography */
+  .photo-frame{border-radius:var(--photo-radius);overflow:hidden;border:1px solid var(--line);background:var(--surface-2)}
+  .photo-frame img{width:100%;height:100%;aspect-ratio:var(--photo-ratio);object-fit:cover}
+  /* ONE primary button (copper) + ONE secondary button (outline) */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit}
+  .btn-primary{background:var(--copper);color:#fff;border-color:var(--copper)}
+  .btn-secondary{background:transparent;color:var(--ink);border-color:var(--ink)}
+  @media (prefers-color-scheme: dark){ .btn-secondary{border-color:var(--muted)} }
+  .btn:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+  .stars{color:#D9930D;letter-spacing:2px;font-size:1.05rem}
+
+  /* Top bar */
+  .topbar{position:sticky;top:0;z-index:50;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+  .brand{font-family:"Newsreader",Georgia,serif;font-weight:700;font-size:1.25rem;color:var(--ink);text-decoration:none;line-height:1.1}
+  .brand small{display:block;font-family:"Public Sans",sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--copper)}
+  nav.main{margin-left:auto;display:none;gap:22px}
+  nav.main a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;padding:8px 2px}
+  .topbar .btn{margin-left:auto;min-height:44px;padding:8px 18px;white-space:nowrap}
+  @media(max-width:560px){
+    .brand{font-size:1.02rem;min-width:0}
+    .brand small{font-size:.56rem;letter-spacing:.07em}
+    .topbar .btn{font-size:.88rem;padding:8px 13px}
+    .topbar-in{gap:10px}
+  }
+  @media(min-width:860px){ nav.main{display:flex} .topbar .btn{margin-left:0} }
+
+  /* Hero */
+  .hero{padding:var(--sp-5) 0 var(--sp-6)}
+  .hero-grid{display:grid;gap:var(--sp-4)}
+  @media(min-width:900px){ .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center} }
+  .hero h1{font-size:var(--fs-display)}
+  .hero .sub{font-size:1.13rem;margin:16px 0 6px}
+  .hero .sub2{color:var(--muted);margin:0 0 20px}
+  .ticks{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:9px}
+  .ticks li{display:flex;gap:10px;align-items:flex-start;font-weight:600}
+  .ticks li::before{content:"";flex:0 0 auto;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--green-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E4634' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center/12px no-repeat}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .hero-note{margin-top:22px;font-family:"Newsreader",Georgia,serif;font-size:1.12rem;font-style:italic}
+  .hero-note strong{font-style:normal}
+  .hero .photo-frame img{object-position:50% 32%}
+
+  /* Proof strip — directly under the hero */
+  .proof-band{padding:var(--sp-5) 0}
+  .proof-grid{display:grid;gap:var(--sp-3);align-items:center}
+  @media(min-width:820px){ .proof-grid{grid-template-columns:340px 1fr;gap:var(--sp-4)} }
+  .proof-grid blockquote{margin:12px 0 14px;font-family:"Newsreader",Georgia,serif;font-size:1.22rem;line-height:1.5}
+  .proof-grid .attr{color:var(--muted);font-size:var(--fs-small);margin:0}
+
+  /* Available now — dark feature band */
+  .avail{background:var(--green-deep);color:#F2F0E6}
+  .avail .kicker{color:var(--copper-bright)}
+  .avail .sec-head p{color:#C9CDBE}
+  .avail-grid{display:grid;gap:var(--sp-3)}
+  @media(min-width:700px){ .avail-grid{grid-template-columns:1fr 1fr} }
+  .card{background:var(--surface);color:var(--ink);border-radius:var(--card-radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+  .card-media{display:grid;grid-template-columns:1fr;gap:6px}
+  @media(min-width:1020px){ .card-media{grid-template-columns:1fr} }
+  .card figure{margin:0;position:relative}
+  .card figure img{width:100%;height:100%;aspect-ratio:var(--photo-ratio);object-fit:cover}
+  .photo-slot{aspect-ratio:var(--photo-ratio);background:var(--surface-2);border:1.5px dashed var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;padding:10px}
+  .photo-slot svg{width:26px;height:26px;stroke:var(--muted);margin-bottom:2px}
+  .photo-slot .slot-title{font-weight:800;font-size:.88rem;line-height:1.25}
+  .photo-slot .slot-sub{color:var(--muted);font-size:.78rem;line-height:1.3}
+  .photo-slot .slot-name{font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:.85rem;color:var(--muted);line-height:1.25}
+  .badge{position:absolute;top:10px;left:10px;background:var(--green-deep);color:#fff;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px;z-index:2}
+  .badge.flash{background:var(--red)}
+  .card-body{padding:var(--card-pad);display:flex;flex-direction:column;gap:8px;flex:1}
+  .card-body h3{font-size:var(--fs-card)}
+  .price{font-family:"Newsreader",Georgia,serif;font-size:1.7rem;font-weight:700;color:var(--copper)}
+  .price .was{font-size:1rem;color:var(--muted);text-decoration:line-through;font-weight:500;margin-left:6px}
+  .price .per{font-family:"Public Sans",sans-serif;font-size:.85rem;color:var(--muted);font-weight:600}
+  .spec{color:var(--muted);font-size:.95rem;margin:0;flex:1}
+  .hold-line{margin:22px 0 0;text-align:center;color:#C9CDBE;font-size:.92rem}
+
+  /* What we do */
+  .trio{display:grid;gap:var(--sp-2)}
+  @media(min-width:820px){ .trio{grid-template-columns:repeat(3,1fr);gap:var(--sp-3)} }
+  .svc h3{font-size:var(--fs-card);margin-bottom:10px}
+  .svc p{margin:0 0 14px;color:var(--muted)}
+  .svc .need{color:var(--ink);font-size:.95rem;margin:0}
+  .svc .need strong{color:var(--green)}
+  @media (prefers-color-scheme: dark){ .svc .need strong{color:var(--copper-bright)} }
+
+  /* Pricing */
+  .price-grid{display:grid;gap:var(--sp-3)}
+  @media(min-width:820px){ .price-grid{grid-template-columns:1fr 1fr} }
+  .pkg{display:grid;gap:6px}
+  .pkg img{max-height:300px;width:auto;margin:4px auto 8px}
+  .pkg h3{font-size:var(--fs-card)}
+  .pkg .amount{font-family:"Newsreader",Georgia,serif;font-size:2.6rem;font-weight:700;line-height:1;color:var(--copper);margin:0}
+  .pkg ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:9px}
+  .pkg ul li{display:flex;gap:10px;align-items:flex-start}
+  .pkg ul li::before{content:"";flex:0 0 auto;width:20px;height:20px;margin-top:2px;border-radius:50%;background:var(--green-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E4634' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center/12px no-repeat}
+  .under-line{text-align:center;color:var(--muted);margin:26px auto 0;max-width:640px}
+  .guardrail{text-align:center;margin:22px auto 0;max-width:680px;background:var(--surface-2);border-radius:var(--card-radius);padding:14px 18px;font-size:.97rem}
+
+  /* Build Yours — tabbed category revolver wheels */
+  .build-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 var(--sp-2)}
+  .build-tab{flex:1 1 auto;min-height:48px;padding:10px 14px;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:800;font-size:.92rem;cursor:pointer;white-space:nowrap}
+  .build-tab[aria-selected="true"]{background:var(--copper);border-color:var(--copper);color:#fff}
+  .build-tab:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+  @media(max-width:560px){ .build-tab{flex:1 1 42%;font-size:.86rem;padding:10px 8px} }
+  .build-row{display:none}
+  .build-row.is-active{display:block}
+  .build-row-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  .build-row-head .step-no{font-family:"Newsreader",Georgia,serif;font-weight:700;font-size:1.5rem;color:var(--copper);line-height:1}
+  .build-row-head h3{font-size:1.45rem}
+  .build-row-head .pick-hint{margin-left:auto;font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .opt-tag{align-self:flex-start;font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;border-radius:999px;background:var(--surface-2);color:var(--muted);border:1px solid var(--line);line-height:1.25}
+  .color-note{color:var(--muted);font-size:.92rem;margin:12px 0 0}
+
+  .wheel{--slotw:198px;--sloth:188px}
+  @media(max-width:560px){ .wheel{--slotw:166px;--sloth:176px} }
+  .wheel-stage{position:relative;height:262px;perspective:950px;overflow:hidden;touch-action:pan-y;border:1px solid var(--line);border-radius:var(--card-radius);background:radial-gradient(ellipse 78% 62% at 50% 46%, var(--surface) 0%, var(--surface-2) 78%, var(--bg) 100%)}
+  @media(max-width:560px){ .wheel-stage{height:238px} }
+  .wheel-hub{position:absolute;left:50%;top:50%;width:218px;height:218px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 50% 42%, var(--surface) 0%, var(--surface-2) 58%, #CFC8B2 100%);border:1px solid var(--line);box-shadow:inset 0 0 0 10px rgba(30,70,52,.06), inset 0 0 0 26px rgba(30,70,52,.04), 0 8px 22px rgba(18,46,33,.10)}
+  @media (prefers-color-scheme: dark){ .wheel-hub{background:radial-gradient(circle at 50% 42%, #2A332A 0%, #20261F 58%, #141814 100%)} }
+  .wheel-hub::after{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;transform:translate(-50%,-50%);border-radius:50%;background:var(--green);border:3px solid var(--surface);box-shadow:0 2px 6px rgba(18,46,33,.35)}
+  .wheel-stage.detent .wheel-hub{animation:detent .22s ease}
+  @keyframes detent{0%{transform:translate(-50%,-50%) scale(1)}40%{transform:translate(-50%,-50%) scale(.965)}100%{transform:translate(-50%,-50%) scale(1)}}
+  .wheel-ring{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform}
+  .wheel-ring.anim{transition:transform .6s cubic-bezier(.3,1.25,.4,1)}
+  .wheel-slot{position:absolute;left:50%;top:50%;width:var(--slotw);height:var(--sloth);margin-left:calc(var(--slotw) / -2);margin-top:calc(var(--sloth) / -2);appearance:none;text-align:center;background:var(--surface);border:2px solid var(--line);border-radius:var(--photo-radius);padding:0;overflow:hidden;cursor:pointer;font:inherit;color:var(--ink);display:flex;flex-direction:column;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+  .wheel-slot:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+  .slot-visual{height:104px;flex:0 0 auto;background:var(--green-soft);color:var(--green);display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+  @media (prefers-color-scheme: dark){ .slot-visual{color:var(--copper-bright)} }
+  .slot-visual svg{width:84px;height:66px;filter:drop-shadow(0 3px 3px rgba(18,46,33,.22))}
+  .slot-visual img{width:100%;height:100%;object-fit:cover}
+  .slot-name{flex:1;display:flex;align-items:center;justify-content:center;padding:10px 12px;font-weight:800;font-size:.94rem;line-height:1.3}
+  .slot-check{position:absolute;top:8px;right:8px;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;display:none;align-items:center;justify-content:center;font-size:.85rem;font-weight:800;line-height:1;z-index:2}
+  .wheel-slot.is-picked{border-color:var(--green);box-shadow:0 0 0 2px var(--green-soft), var(--shadow)}
+  .wheel-slot.is-picked .slot-check{display:flex}
+  .wheel-slot.is-picked .slot-visual{background:var(--green);color:#fff}
+  .wheel-slot.is-front{border-color:var(--copper);box-shadow:0 16px 34px rgba(18,46,33,.22)}
+  .wheel-nav{display:flex;align-items:center;gap:12px;margin-top:12px}
+  .wheel-arrow{flex:0 0 auto;width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--surface);color:var(--green);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+  @media (prefers-color-scheme: dark){ .wheel-arrow{color:var(--copper-bright)} }
+  .wheel-arrow svg{width:22px;height:22px}
+  .wheel-arrow:focus-visible,.wheel-dot:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+  .wheel-arrow:active{transform:scale(.93)}
+  .wheel-dots{display:flex;gap:8px;margin:0 auto}
+  .wheel-dot{width:12px;height:12px;border-radius:50%;border:2px solid var(--muted);background:transparent;padding:0;cursor:pointer}
+  .wheel-dot.is-on{background:var(--copper);border-color:var(--copper)}
+  .wheel-count{font-size:.82rem;font-weight:800;letter-spacing:.06em;color:var(--muted);white-space:nowrap}
+  .wheel-panels{margin-top:12px}
+  .wheel-info{display:none;gap:8px}
+  .wheel-info.is-active{display:grid;justify-items:start}
+  .wp-kicker{margin:0;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--copper)}
+  .wp-name{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.42rem;line-height:1.15;margin:0}
+  .wp-detail{margin:0;color:var(--muted);font-size:.96rem}
+  .wheel-info .opt-example{margin:2px 0 0;width:100%}
+  .pick-btn{margin-top:6px;min-height:48px}
+  .pick-btn[aria-pressed="true"]{background:var(--green-deep);border-color:var(--green-deep)}
+  @media (prefers-reduced-motion: reduce){ .wheel-ring.anim{transition:none} .wheel-stage.detent .wheel-hub{animation:none} }
+
+  /* Real example product line under post / mailbox panels */
+  .opt-example{margin:6px 0 0;padding:8px 10px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;font-size:.78rem;line-height:1.45;color:var(--muted)}
+  .opt-example .ex-label{font-weight:800;font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;color:var(--copper);display:block;margin-bottom:1px}
+  .opt-example a{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:2px;overflow-wrap:break-word}
+  @media (prefers-color-scheme: dark){ .opt-example a{color:var(--copper-bright)} }
+  .store-footnote{text-align:center;color:var(--muted);font-size:.86rem;margin:2px auto 22px;max-width:640px}
+  .picks-bar{background:var(--green-deep);color:#F2F0E6;border-radius:var(--card-radius);padding:22px;display:grid;gap:16px;margin-top:6px}
+  @media(min-width:820px){ .picks-bar{grid-template-columns:1fr auto;align-items:center} }
+  .picks-bar .picks-label{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--copper-bright);margin:0 0 6px}
+  .picks-bar .picks-text{margin:0;font-size:1.02rem;line-height:1.5}
+  .picks-bar .picks-note{margin:8px 0 0;color:#C9CDBE;font-size:.88rem}
+  .picks-bar .btn{white-space:normal;text-align:center}
+  .build-foot{text-align:center;margin:24px auto 0;max-width:680px}
+  .build-foot .haul{font-weight:700;margin:0 0 8px}
+  .build-foot .closing{color:var(--muted);margin:0;font-family:"Newsreader",Georgia,serif;font-style:italic;font-size:1.08rem}
+
+  /* Recent work — swipe strip */
+  .work-strip{display:flex;gap:16px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch;max-width:100%}
+  .work-strip .slot{flex:0 0 min(560px,88vw);scroll-snap-align:start;display:flex;align-items:center;justify-content:center;min-height:180px;text-align:center;color:var(--muted);font-size:.95rem;border-style:dashed}
+  .work-card{flex:0 0 min(520px,88vw);scroll-snap-align:start}
+  .work-card h3{font-size:1.2rem;margin:12px 0 6px}
+  .work-card p{margin:0 0 8px;color:var(--muted)}
+  .work-card .stars{margin:0}
+
+  /* Quote */
+  .fastest{background:var(--green);color:#fff;border-radius:var(--card-radius);padding:16px 20px;font-size:1.05rem;margin-bottom:26px;text-align:center}
+  .fastest a{color:#FFD9A0;font-weight:800;text-decoration:none;white-space:nowrap}
+  .quote-grid{display:grid;gap:26px}
+  @media(min-width:900px){ .quote-grid{grid-template-columns:1.15fr .85fr} }
+  form{display:grid;gap:14px}
+  label{font-weight:700;font-size:.92rem;display:grid;gap:6px}
+  input,select,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+  input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--copper);outline-offset:1px}
+  textarea{min-height:96px;resize:vertical}
+  .form-note{font-size:.88rem;color:var(--muted);margin:0}
+  .form-msg{display:none;background:var(--green-soft);border:1px solid var(--green);border-radius:10px;padding:12px 14px;font-size:.95rem}
+  /* Carried-over live quote form (FormSubmit) — live field structure, mock styling */
+  .quote-form-card{margin-top:26px}
+  .quote-form-card h3{font-size:1.3rem;margin-bottom:6px}
+  .quote-form-card .qf-sub{margin:0 0 18px;color:var(--muted)}
+  .quote-form .field{display:grid;gap:6px}
+  .quote-form .field-row{display:grid;gap:14px}
+  @media(min-width:700px){ .quote-form .field-row{grid-template-columns:1fr 1fr} }
+  .quote-form .fineprint{font-size:.88rem;color:var(--muted);margin:0}
+  .quote-form button[type="submit"]{justify-self:start}
+  @media(max-width:560px){ .quote-form button[type="submit"]{justify-self:stretch} }
+  /* Pereira before / after pair in Recent Work */
+  .ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .ba-grid figure{margin:0;position:relative}
+  .ba-grid .photo-frame img{aspect-ratio:3/4}
+  .mini-steps{list-style:none;margin:0;padding:0;display:grid;gap:16px;align-content:start}
+  .mini-steps li{display:flex;gap:14px}
+  .mini-steps .n{font-family:"Newsreader",Georgia,serif;font-weight:700;font-size:1.5rem;color:var(--copper);line-height:1.2}
+  .mini-steps p{margin:2px 0 0;color:var(--muted);font-size:.95rem}
+  .mini-steps strong{color:var(--ink)}
+
+  /* Supporting blocks below the form — compact */
+  .support{padding:var(--sp-5) 0}
+  .support .sec-head{margin-bottom:var(--sp-3)}
+  .steps{display:grid;gap:12px}
+  @media(min-width:820px){ .steps{grid-template-columns:repeat(3,1fr)} }
+  .step{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:start;padding:18px 20px}
+  .step .num{font-family:"Newsreader",Georgia,serif;font-size:1.9rem;font-weight:700;color:var(--copper);line-height:1;grid-row:1 / span 2}
+  .step h3{font-size:1.18rem;margin:2px 0 4px}
+  .step p{margin:0;color:var(--muted);font-size:.95rem}
+  .discount-band{display:grid;gap:14px}
+  @media(min-width:820px){ .discount-band{grid-template-columns:repeat(3,1fr)} }
+  .disc{text-align:center;padding:6px 10px}
+  .disc+.disc{border-top:1px solid var(--line)}
+  @media(min-width:820px){ .disc+.disc{border-top:none;border-left:1px solid var(--line)} }
+  .disc .big{font-family:"Newsreader",Georgia,serif;font-size:1.9rem;font-weight:700;color:var(--copper)}
+  .disc p{margin:4px 0 0;color:var(--muted);font-size:.93rem}
+  .disc-note{text-align:center;color:var(--muted);font-size:.9rem;margin:14px 0 0}
+  .ll-grid{display:grid;gap:var(--sp-3)}
+  @media(min-width:820px){ .ll-grid{grid-template-columns:1fr 1fr} }
+  .ll h3{font-size:var(--fs-card);margin-bottom:4px}
+  .ll .range{font-family:"Newsreader",Georgia,serif;font-size:1.3rem;color:var(--copper);font-weight:700;margin:0}
+  .ll table{width:100%;border-collapse:collapse;margin:14px 0}
+  .ll td{padding:9px 2px;border-bottom:1px solid var(--line);font-size:.98rem}
+  .ll td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+  .ll ul{margin:6px 0 0;padding-left:18px;color:var(--muted);font-size:.95rem}
+  .ll-toggle{margin:0 0 6px}
+  .ll-panel{margin-top:16px}
+  .ll-panel[hidden]{display:none}
+  .ll-foot{text-align:center;color:var(--muted);margin:22px 0 0}
+
+  /* Ask Post & Polish */
+  .voices{display:grid;gap:var(--sp-2);margin-bottom:var(--sp-3)}
+  @media(min-width:820px){ .voices{grid-template-columns:1fr 1fr;gap:var(--sp-3)} }
+  .voice{border-radius:var(--card-radius);padding:var(--card-pad);color:#F2F0E6}
+  .voice.post{background:#2A2E2A}
+  .voice.polish{background:var(--green-deep)}
+  .voice h3{font-size:var(--fs-card)}
+  .voice p{margin:8px 0 0;color:#D8DACB}
+  .faq{display:grid;gap:12px}
+  .qa{padding:0;overflow:hidden}
+  .qa h3{margin:0}
+  .qa-toggle{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;background:none;border:0;padding:17px 20px;font:inherit;font-weight:800;font-size:1.02rem;text-align:left;cursor:pointer;color:var(--ink)}
+  .qa-toggle::after{content:"";flex:0 0 auto;width:10px;height:10px;border-right:2.5px solid var(--copper);border-bottom:2.5px solid var(--copper);transform:rotate(45deg);transition:transform .2s ease;margin-right:4px}
+  .qa-toggle[aria-expanded="true"]::after{transform:rotate(225deg)}
+  .qa-toggle:focus-visible{outline:3px solid var(--copper);outline-offset:-3px}
+  .qa-panel{padding:0 20px 18px}
+  .qa-panel[hidden]{display:none}
+  .qa-panel p{margin:0;color:var(--muted)}
+
+  /* Mega tabs + supporting tabs */
+  .ways-sec{padding:var(--sp-6) 0}
+  .support-tabs-sec{padding:var(--sp-5) 0 var(--sp-6)}
+  .mega-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 var(--sp-3)}
+  .mega-tab{flex:1 1 auto;min-height:52px;padding:12px 16px;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-weight:800;font-size:.98rem;cursor:pointer;white-space:nowrap}
+  .mega-tab[aria-selected="true"]{background:var(--copper);border-color:var(--copper);color:#fff}
+  .mega-tab:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+  @media(max-width:560px){ .mega-tab{flex:1 1 42%;font-size:.88rem;padding:10px 8px} .support-tabs .mega-tab{flex:1 1 42%} }
+  .mega-panel{display:none}.mega-panel.is-active{display:block}.mega-panel[hidden]{display:none}
+  .support-panel{display:none}.support-panel.is-active{display:block}.support-panel[hidden]{display:none}
+  .avail-panel-dark{background:var(--green-deep);color:#F2F0E6;border-radius:var(--card-radius);padding:var(--sp-3)}
+  @media(max-width:560px){ .avail-panel-dark{padding:16px} }
+  .avail-panel-dark .kicker{color:var(--copper-bright)}
+  .avail-panel-dark .sec-head p{color:#C9CDBE}
+  .avail-panel-dark .hold-line{color:#C9CDBE}
+  .picks-estimate{margin:10px 0 0;font-family:"Newsreader",Georgia,serif;font-size:1.35rem;font-weight:700;color:#FFD9A0;line-height:1.3}
+  .picks-install{margin:4px 0 0;color:#F2F0E6;font-size:.95rem;font-weight:600}
+  /* Landlord calculator */
+  .calc{margin-bottom:var(--sp-3);display:grid;gap:14px}
+  .calc h3{font-size:var(--fs-card)}
+  .calc-sub{margin:0;color:var(--muted)}
+  .calc-controls{display:grid;gap:12px}
+  @media(min-width:700px){ .calc-controls{grid-template-columns:1fr 1fr 1fr} }
+  .calc-controls label{font-weight:700;font-size:.92rem;display:grid;gap:6px}
+  .calc-controls select{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+  .qty-stepper{display:flex;align-items:stretch;gap:8px}
+  .qty-stepper button{flex:0 0 48px;min-height:48px;border-radius:10px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-size:1.3rem;font-weight:800;cursor:pointer}
+  .qty-stepper input{flex:1;min-width:0;text-align:center}
+  .qty-stepper button:focus-visible{outline:3px solid var(--copper);outline-offset:1px}
+  .calc-out{margin:0;display:grid;gap:0}
+  .calc-out>div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;border-bottom:1px solid var(--line)}
+  .calc-out dt{color:var(--muted);font-weight:600}
+  .calc-out dd{margin:0;font-weight:800}
+  .calc-out .calc-total-row{border-bottom:none;padding-top:12px}
+  .calc-out .calc-total-row dt{color:var(--ink);font-weight:800;font-size:1.05rem}
+  .calc-out .calc-total-row dd{font-family:"Newsreader",Georgia,serif;font-size:2.2rem;line-height:1;color:var(--copper)}
+  .calc-note{margin:0;color:var(--muted);font-size:.92rem}
+  .calc .btn{justify-self:start}
+  @media(max-width:560px){ .calc .btn{justify-self:stretch} }
+
+  /* Footer */
+  footer{background:var(--green-deep);color:#D8DACB;padding:52px 0 110px}
+  @media(min-width:860px){ footer{padding-bottom:52px} }
+  footer h2{color:#fff;font-size:1.9rem}
+  footer a{color:#FFD9A0}
+  .foot-grid{display:grid;gap:28px;margin-top:8px}
+  @media(min-width:820px){ .foot-grid{grid-template-columns:1.2fr 1fr 1fr} }
+  .towns p{margin:0 0 8px;font-size:.95rem}
+  .towns strong{color:#fff}
+  .foot-meta p{margin:0 0 8px;font-size:.95rem}
+  .mock-label{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18);font-size:.8rem;color:#9AA48F;text-align:center}
+
+  /* Sticky mobile call bar */
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb, var(--surface) 94%, transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s ease}
+  .callbar.show{transform:none}
+  .callbar a{flex:1;min-height:50px}
+  @media(min-width:860px){ .callbar{display:none} }
+
+  /* ============ SQUARED MODULAR GRID — bento app shell ============
+     Sharp corners (<=4px), 1px ink grid lines, 3 stacked screens.
+     Screen 1: Hero (7x2) + Proof (5) + What We Do (5), Ways full width.
+     Screen 2: Recent Work (7) + Quote (5). Screen 3: Support + footer. */
+  :root{ --card-radius:4px; --photo-radius:2px; }
+  .wrap{max-width:1280px}
+  .card-x,.card,.voice,.qa,.picks-bar,.fastest,.avail-panel-dark,.guardrail,.photo-slot,.opt-example,.form-msg{border-radius:4px}
+  .photo-frame,.photo-frame img,.card figure img{border-radius:2px}
+  .btn,.build-tab,.mega-tab{border-radius:4px}
+  .badge{border-radius:2px}
+  input,select,textarea,.calc-controls select,.qty-stepper button,.qty-stepper input{border-radius:3px}
+  .wheel-stage{border-radius:4px}
+  .wheel-slot{border-radius:3px}
+  .opt-tag{border-radius:2px}
+  .ticks li::before,.pkg ul li::before{border-radius:2px}
+
+  /* Slim squared header */
+  .topbar-in{padding:6px 0}
+  .brand{font-size:1.12rem}
+  .topbar .btn{min-height:40px}
+
+  /* The shell: one grid, hairline ink lines between tiles */
+  .shell{max-width:1280px;margin:10px auto 0;display:grid;grid-template-columns:repeat(12,1fr);gap:1px;background:var(--line);border:1px solid var(--line);width:calc(100% - 20px)}
+  .tile{background:var(--surface);padding:20px;min-width:0;overflow:hidden}
+  .tile .sec-head{margin-bottom:16px}
+  .tile .sec-head h2{font-size:1.55rem}
+  .tile .kicker{margin-bottom:6px}
+  section.tile{padding:20px}
+
+  /* --- Screen 1 placement (desktop) --- */
+  .tile-hero{grid-column:1 / span 7;grid-row:1 / span 2;background:var(--bg);padding:26px;display:flex}
+  .tile-proof{grid-column:8 / span 5;grid-row:1}
+  .tile-services{grid-column:8 / span 5;grid-row:2}
+  .tile-ways{grid-column:1 / -1;grid-row:3;background:var(--bg)}
+  .tile-work{grid-column:1 / span 7;grid-row:4}
+  .tile-quote{grid-column:8 / span 5;grid-row:4;background:var(--surface-2)}
+  .tile-support{grid-column:1 / -1;grid-row:5;background:var(--surface-2)}
+
+  /* Hero tile: single column, photo as a squared banner strip */
+  .hero-grid{display:flex;flex-direction:column;gap:16px;width:100%}
+  .hero h1{font-size:clamp(2.3rem,4.2vw,3.2rem)}
+  .hero .sub{margin:10px 0 4px;font-size:1.05rem}
+  .hero .sub2{margin-bottom:12px}
+  .ticks{gap:6px;margin-bottom:16px}
+  .hero-note{margin-top:14px;font-size:1.02rem}
+  .tile-hero .photo-frame{margin-top:auto}
+  .tile-hero .photo-frame img{aspect-ratio:16/6;object-position:50% 32%}
+
+  /* Proof tile: photo strip on top, review compact below */
+  .proof-grid{display:block}
+  .tile-proof .photo-frame{margin-bottom:12px}
+  .tile-proof .photo-frame img{aspect-ratio:16/7}
+  .proof-grid blockquote{font-size:1rem;line-height:1.45;margin:8px 0 8px}
+  .proof-band{padding:20px}
+
+  /* What We Do tile: three services as compact rows, no nested cards */
+  .tile-services .trio{display:grid;grid-template-columns:1fr;gap:0}
+  .tile-services .svc.card-x{background:transparent;border:none;box-shadow:none;border-radius:0;padding:10px 0;border-bottom:1px solid var(--line)}
+  .tile-services .svc.card-x:last-child{border-bottom:none;padding-bottom:0}
+  .tile-services .svc.card-x:first-child{padding-top:0}
+  .svc h3{font-size:1.12rem;margin-bottom:4px}
+  .svc p{margin-bottom:6px;font-size:.93rem}
+
+  /* Ways tile: squared tab bar */
+  .ways-sec{padding:20px}
+  .mega-tabs{margin-bottom:16px;gap:1px;background:var(--line);border:1px solid var(--line);padding:1px}
+  .mega-tab{border:none;border-radius:0;min-height:46px}
+  .build-tabs{gap:1px;background:var(--line);border:1px solid var(--line);padding:1px}
+  .build-tab{border:none;border-radius:0;min-height:44px}
+
+  /* Screen 2 tiles */
+  .tile-work .work-strip{padding-bottom:8px}
+  .tile-work .work-strip .slot{min-height:150px}
+  .tile-quote .quote-grid{grid-template-columns:1fr;gap:14px}
+  .tile-quote .fastest{margin-bottom:14px;padding:12px 14px;font-size:.98rem}
+  .tile-quote .mini-steps{gap:1px;background:var(--line);border:1px solid var(--line)}
+  .tile-quote .mini-steps li.card-x{border:none;border-radius:0;box-shadow:none;padding:12px 14px}
+  .tile-quote form.card-x{padding:18px}
+
+  /* Support tile */
+  .support-tabs-sec{padding:20px}
+  .support-tabs-sec .mega-tabs{margin-bottom:16px}
+
+  /* Footer as a squared band */
+  footer{margin-top:10px;border-top:1px solid var(--line)}
+
+  /* --- Mobile: stack in reading order, each a compact squared panel --- */
+  @media(max-width:900px){
+    .shell{display:flex;flex-direction:column;width:calc(100% - 16px);margin-top:8px}
+    .tile,section.tile{padding:16px}
+    .tile-hero{order:1}
+    .tile-proof{order:2}
+    .tile-ways{order:3}
+    .tile-quote{order:4}
+    .tile-work{order:5}
+    .tile-services{order:6}
+    .tile-support{order:7}
+    .tile-hero .photo-frame img{aspect-ratio:16/8}
+    .mega-tab,.build-tab{flex:1 1 42%}
+  }
+
+  /* ============ RESEARCHED FORMULA LAYOUT (StoryBrand order, dashboard cards) ============ */
+  .head-rating{display:inline-flex;align-items:center;gap:7px;font-size:.85rem;font-weight:700;color:var(--muted);white-space:nowrap}
+  .head-rating .stars{font-size:.9rem}
+  .head-call{color:var(--ink);text-decoration:none;font-weight:700;font-size:.95rem;white-space:nowrap;margin-left:auto;display:inline-flex;align-items:center}
+  @media(min-width:860px){ .head-call{margin-left:0} }
+  @media(max-width:859px){
+    .topbar-in{flex-wrap:wrap;row-gap:3px;column-gap:10px;padding-top:8px;padding-bottom:7px}
+    .brand{order:1;flex:1 1 auto;min-width:0}
+    .topbar .btn{order:2;margin-left:0;flex:0 0 auto}
+    .head-rating{order:3;flex:0 1 auto;font-size:.76rem;gap:5px;line-height:1.2}
+    .head-rating .stars{font-size:.78rem;letter-spacing:1px}
+    .head-call{order:4;margin-left:auto;font-size:.84rem;line-height:1.2;padding:2px 0}
+    nav.main{display:none}
+  }
+  @media(max-width:380px){
+    .head-rating{font-size:.7rem}
+    .head-call{font-size:.78rem}
+    .topbar .btn{font-size:.84rem;padding:7px 11px}
+  }
+  /* Screen 1 + 2 placement */
+  .tile-hero{grid-column:1 / span 7;grid-row:auto}
+  .tile-proof{grid-column:8 / span 5;grid-row:auto}
+  .tile-snapshot{grid-column:1 / span 7;background:var(--bg)}
+  .tile-trust{grid-column:8 / span 5}
+  .tile-config,.tile-packages,.tile-avail,.tile-segments,.tile-plan,.tile-guide,.tile-work,.tile-quote,.tile-depth{grid-column:1 / -1;grid-row:auto}
+  .tile-avail{padding:0}
+  .tile-avail .avail-panel-dark{border-radius:0;height:100%}
+  .snap-range{font-family:"Newsreader",Georgia,serif;font-size:2rem;font-weight:700;color:var(--copper);margin:0 0 10px;line-height:1.1}
+  .snap-label{font-family:"Public Sans",sans-serif;font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block}
+  .snap-rows{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin:0 0 12px}
+  .snap-row{display:flex;justify-content:space-between;align-items:baseline;background:var(--surface);margin:0;padding:10px 14px;font-weight:700}
+  .snap-row strong{font-family:"Newsreader",Georgia,serif;font-size:1.5rem;color:var(--copper)}
+  .snap-line{color:var(--muted);margin:0 0 16px}
+  .trust-line{color:var(--muted);margin:0 0 16px}
+  .cta-repeat{margin-top:18px}
+  /* Configurator audience modes */
+  .mode-tabs{display:flex;gap:1px;flex-wrap:wrap;margin:0 0 var(--sp-3);background:var(--line);border:1px solid var(--line);padding:1px}
+  .mode-tab{flex:1 1 auto;min-height:46px;padding:10px 14px;border:none;border-radius:0;background:var(--surface);color:var(--ink);font:inherit;font-weight:800;font-size:.95rem;cursor:pointer;white-space:nowrap}
+  .mode-tab[aria-selected="true"]{background:var(--copper);color:#fff}
+  .mode-tab:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
+  @media(max-width:560px){ .mode-tab{flex:1 1 42%;font-size:.86rem;padding:10px 8px} }
+  .mode-panel{display:none}.mode-panel.is-active{display:block}.mode-panel[hidden]{display:none}
+  .store-intro{color:var(--muted);max-width:680px;margin:0 0 16px}
+  /* Segments (landlord + store-bought summaries) */
+  .seg-grid{display:grid;gap:16px}
+  @media(min-width:820px){ .seg-grid{grid-template-columns:1fr 1fr} }
+  .seg-card .sec-head{margin-bottom:10px}
+  .seg-card .sec-head h2{font-size:1.4rem}
+  /* Service-area strip inside Recent Work */
+  .area-strip{margin-top:16px;border-top:1px solid var(--line);padding-top:14px;display:grid;gap:4px}
+  .area-strip p{margin:0;font-size:.95rem;color:var(--muted)}
+  .area-strip strong{color:var(--ink)}
+  /* Quote tile back to two-column inside */
+  .tile-quote .quote-grid{gap:26px}
+  @media(min-width:900px){ .tile-quote .quote-grid{grid-template-columns:1.15fr .85fr} }
+  .tile-quote .mini-steps{gap:16px;background:none;border:none}
+  .tile-quote .mini-steps li.card-x{border:var(--card-border);border-radius:4px;box-shadow:var(--card-shadow);padding:18px 20px}
+  /* Depth tile spacing */
+  .tile-depth .voices{margin-top:16px}
+  .tile-depth .faq{margin-top:16px}
+  @media(max-width:900px){
+    .tile-hero{order:1}.tile-proof{order:2}.tile-snapshot{order:3}.tile-trust{order:4}
+    .tile-paper{order:5}.tile-packages{order:6}.tile-config{order:7}.tile-avail{order:8}.tile-segments{order:9}
+    .tile-plan{order:10}.tile-guide{order:11}.tile-work{order:12}.tile-quote{order:13}.tile-depth{order:14}
+  }
+  /* Desktop grid follows the same researched order: fixed pricing BEFORE the
+     configurator, which is a secondary visualizer, never the primary flow */
+  .tile-hero{order:1}.tile-proof{order:2}.tile-snapshot{order:3}.tile-trust{order:4}
+  .tile-paper{order:5;grid-column:1 / -1}
+  .tile-packages{order:6}.tile-config{order:7}.tile-avail{order:8}.tile-segments{order:9}
+  .tile-plan{order:10}.tile-guide{order:11}.tile-work{order:12}.tile-quote{order:13}.tile-depth{order:14}
+  /* Paperwork / trust tile */
+  .paper-grid{display:grid;gap:20px}
+  @media(min-width:900px){ .paper-grid{grid-template-columns:1.05fr .95fr;align-items:start} }
+  .paper-ticks{margin:0}
+  .spec-card h3{font-size:1.25rem;margin-bottom:8px}
+  .spec-card svg{width:100%;height:auto;margin:4px 0 10px;color:var(--muted)}
+  .spec-card ul{margin:0;padding-left:18px;display:grid;gap:7px;color:var(--muted)}
+  .spec-card ul strong{color:var(--ink)}
+  .spec-note{margin:12px 0 0;color:var(--muted);font-size:.9rem}
+  /* Wheel slots show real store and install photos */
+
+  /* ============ FOR PARTNERS — quiet homepage band + partners page ============ */
+  .tile-partners{order:15;grid-column:1/-1;background:var(--surface-2);display:flex;align-items:center;gap:16px 24px;flex-wrap:wrap;justify-content:space-between}
+  .tile-partners .pb-text{max-width:760px;min-width:min(480px,100%)}
+  .tile-partners h2{font-size:1.3rem;margin:0 0 4px}
+  .tile-partners p{margin:0;color:var(--muted);font-size:.97rem}
+  .tile-partners .btn{flex:0 0 auto}
+  .partners-page{max-width:1280px;margin:10px auto 0;width:calc(100% - 20px);border:1px solid var(--line);background:var(--surface);padding:28px 20px 32px}
+  @media(max-width:900px){ .partners-page{width:calc(100% - 16px);padding:22px 16px 26px} }
+  .partners-page[hidden]{display:none}
+  main[hidden]{display:none}
+  .back-link{display:inline-flex;align-items:center;gap:6px;font-weight:700;text-decoration:none;margin-bottom:18px}
+  .partners-page h1{font-size:clamp(2rem,5.4vw,3.1rem);max-width:820px}
+  .partners-page h1 em{font-style:italic;color:var(--copper)}
+  .partners-intro{color:var(--muted);font-size:1.08rem;max-width:760px;margin:14px 0 0}
+  .partner-grid{display:grid;gap:16px;margin-top:26px}
+  @media(min-width:820px){ .partner-grid{grid-template-columns:1fr 1fr} }
+  .partner-card h3{font-size:1.3rem;margin-bottom:8px}
+  .partner-card p{color:var(--muted);margin:0}
+  .partner-card p + p{margin-top:10px}
+  .partner-card p strong{color:var(--ink)}
+  .partner-card .ticks{margin:10px 0 4px}
+  .partner-card .ticks li{font-weight:600;font-size:.97rem}
+  .partner-wide{margin-top:16px;display:flex;align-items:center;gap:16px 24px;flex-wrap:wrap;justify-content:space-between}
+  .partner-wide .pw-text{max-width:760px;min-width:min(480px,100%)}
+  .partner-wide h3{font-size:1.3rem;margin-bottom:6px}
+  .partner-wide p{color:var(--muted);margin:0}
+  .partner-wide .btn{flex:0 0 auto}
+  .partners-cta{background:var(--green-deep);color:#F2F0E6;border-radius:4px;padding:26px;margin-top:26px}
+  .partners-cta h2{color:#fff;font-size:1.7rem;margin-bottom:8px}
+  .partners-cta h2 em{font-style:italic;color:var(--copper-bright)}
+  .partners-cta p{color:#C9CDBE;margin:0 0 18px;max-width:680px}
+  .partners-cta p a{color:#FFD9A0;font-weight:700}
+  .partners-cta .hero-ctas{margin:0}
+
+  /* ============ VISUAL DEPTH PASS — value & contrast only, same palette ============
+     No new hues: cream / ink / copper throughout. Four moves:
+     1) Available Now illustrations sit in ink frames with a deep-cream mat,
+        so the pale art reads as intentional, framed work — not blank white.
+     2) Call / text CTAs and the Flash badge carry copper at full strength
+        (copper-bright, ink text — 4.77:1) instead of the muted copper.
+     3) The footer lands on dark ink instead of green, anchoring the page.
+     4) Desktop header holds one line: nothing in it wraps mid-phrase.   */
+  :root{ --ink-panel:#1D2420; --mat-cream:#E6dec6; --footer-bg:#1D2420 }
+  @media (prefers-color-scheme: dark){ :root{ --ink-panel:#0D110D; --mat-cream:#2A2E24; --footer-bg:#0B0E0B } }
+
+  /* 1 — Available Now: ink frame + deep-cream mat around each illustration */
+  .tile-avail .card{border:1px solid var(--ink-panel)}
+  .tile-avail .card-media{background:var(--ink-panel);padding:14px}
+  .tile-avail .card figure{background:var(--mat-cream);padding:6px;border:1px solid rgba(242,240,230,.22)}
+  .tile-avail .card figure img{background:#F5F1E6;height:auto}
+  @media(max-width:560px){ .tile-avail .card-media{padding:10px} }
+
+  /* 2 — Full-strength copper on call / text CTAs + Flash badge */
+  a.btn-primary[href^="tel:"],a.btn-primary[href^="sms:"]{background:var(--copper-bright);border-color:var(--copper-bright);color:#1D2420}
+  a.btn-primary[href^="tel:"]:hover,a.btn-primary[href^="sms:"]:hover{background:var(--copper);border-color:var(--copper);color:#fff}
+  .badge.flash{background:var(--copper-bright);color:#1D2420}
+
+  /* 3 — Dark ink footer, copper edge where the page lands */
+  footer{background:var(--footer-bg);border-top:3px solid var(--copper-bright)}
+
+  /* Depth on the real photography: a firmer frame + the shared shadow,
+     so photos sit INTO the page instead of floating on it */
+  .tile-hero .photo-frame,.tile-proof .photo-frame,.tile-work .photo-frame{border-color:var(--ink-panel);box-shadow:var(--shadow)}
+
+  /* 4 — Header: one line on desktop, no mid-phrase wraps */
+  .brand{flex:0 0 auto;white-space:nowrap}
+  .brand small{white-space:nowrap}
+  nav.main a{white-space:nowrap}
+  .head-rating,.head-call,.topbar .btn{flex:0 0 auto}
+  @media(min-width:860px){
+    .topbar-in{flex-wrap:nowrap;gap:16px}
+    .brand small{font-size:.62rem;letter-spacing:.07em}
+    nav.main{gap:14px;flex:0 1 auto}
+    nav.main a{font-size:.92rem;padding:8px 0}
+    .head-call{font-size:.9rem}
+    .topbar .btn{padding:8px 14px}
+  }
+  @media(min-width:860px) and (max-width:1180px){ .head-rating{display:none} }
+  @media(min-width:860px) and (max-width:1020px){ .head-call{display:none} }
+</style>
 </head>
 <body>
 
-<!-- ================= HEADER ================= -->
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="#top" aria-label="NE Post and Polish home">
-      <img src="images/logo.png" alt="NE Post &amp; Polish logo">
-    </a>
-    <!-- EDIT: mobile menu button — no need to touch this -->
-    <button class="nav-burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="main-nav">
-      <a href="#services">Services</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#multiunit">Landlords</a>
-      <a href="#volume">Volume</a>
-      <a href="#work">Work</a>
-      <a href="#faq">FAQ</a>
-      <a href="#quote">Quote</a>
-      <a href="#contact">Book</a>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">NE Post &amp; Polish<small>Mailbox specialists — RI · MA · CT</small></a>
+    <span class="head-rating"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0 · 1 Google review</span></span>
+    <nav class="main" aria-label="Main">
+      <a href="#available">Available Now</a>
+      <a href="#packages">Pricing</a>
+      <a href="#configurator">Build Yours</a>
+      <a href="#work">Recent Work</a>
+      <a href="#quote">Get a Quote</a>
     </nav>
-    <!-- EDIT: phone number — change in both the link and the text -->
-    <a class="btn btn-small" href="tel:+14016966857">(401) 696-6857</a>
+    <a class="head-call" href="tel:+14016966857">Call (401) 696-6857</a>
+    <a class="btn btn-primary" href="#configurator">Get My Price</a>
   </div>
 </header>
 
-<!-- ================= HERO ================= -->
-<section class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <!-- EDIT: small kicker line above the headline -->
-      <p class="kicker">Mailbox specialists &mdash; RI &middot; MA &middot; CT</p>
-      <!-- EDIT: main headline -->
-      <h1>Reclaim your <em>Saturday.</em></h1>
-      <!-- EDIT: sub-headline -->
-      <p class="lede">Two minutes to book. One visit to fix. Zero weekends lost to a mailbox project.</p>
-      <!-- EDIT: plain description — what the business does and where -->
-      <p class="lede">We install, replace, and restore mailbox posts across northern Rhode Island, nearby Massachusetts, and northeastern Connecticut.</p>
-      <div class="hero-cta">
-        <a class="btn btn-gold" href="tel:+14016966857">Call (401) 696-6857</a>
-        <a class="btn btn-ghost" href="#pricing">See pricing</a>
+<main id="top">
+  <div class="shell">
+
+  <!-- 1. HERO -->
+  <div class="hero tile tile-hero">
+    <div class="hero-grid">
+      <div>
+        <p class="kicker">Mailbox Installation — Northern RI · Nearby MA · Northeastern CT</p>
+        <h1>Mailbox installed <em>right</em> — northern Rhode Island.</h1>
+        <p class="sub">Standard $349 installed · Premium $470 installed. Fixed price in writing before we start — set to USPS spec: 41–45″ to the mail entry, 6–8″ back from the curb.</p>
+        <p class="sub2">Two minutes to book, one visit to fix, zero weekends lost to a mailbox project. We install, replace, and restore mailbox posts across northern Rhode Island, nearby Massachusetts, and northeastern Connecticut — and your Saturday stays yours.</p>
+        <ul class="ticks">
+          <li>Firm, all-inclusive price before we schedule</li>
+          <li>No estimator visit needed — send a photo and we quote</li>
+          <li>Old unit removed and hauled away</li>
+          <li>Installed within 3 days of booking</li>
+        </ul>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="tel:+14016966857">Call (401) 696-6857</a>
+          <a class="btn btn-primary" href="sms:+14016966857">Text a photo</a>
+        </div>
+        <p class="hero-note">We don't do gutters, fences, or odd jobs. We do <strong>mailboxes</strong> — which is exactly why yours will be done right. This is the bar. <em>We set it.</em></p>
       </div>
-      <ul class="hero-checks">
-        <li>Firm, all-inclusive price before we schedule</li>
-        <li>No estimator visit needed &mdash; send a photo and we quote</li>
-        <li>Old unit removed and hauled away</li>
-        <li>Installed within 3 days of booking</li>
+      <div class="photo-frame">
+        <img src="assets/hero-posts.webp" alt="Three finished NE Post &amp; Polish mailbox posts with solar lights" fetchpriority="high" />
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. PROOF STRIP -->
+  <section class="proof-band tile tile-proof" id="proof">
+    <div class="proof-grid">
+      <div class="photo-frame">
+        <img src="assets/post-wood-crossarm.webp" alt="A finished wood crossarm mailbox post installed by NE Post &amp; Polish" loading="lazy" decoding="async" />
+      </div>
+      <div>
+        <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+        <blockquote>Steven had reached out to me via email and was very cordial. He explained the service he provides and coincidentally I needed a new mailbox installed. Stephen didn't hesitate to give me my quote and get the job done promptly. He even went the extra mile and to me that is more valuable than anything else. I highly recommend his services in judging by how much traveling I do and how many mailboxes I see could use help, he will be busy for a long time lol</blockquote>
+        <p class="attr">— Mike Pereira, Google review, October 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="tile tile-snapshot" id="snapshot">
+    <div class="sec-head">
+        <p class="kicker">Pricing</p>
+        <h2>Fixed prices. <em>No fluctuating quotes.</em></h2>
+      </div>
+      <p class="snap-range"><span class="snap-label">Price Range:</span> $200 - $899</p>
+      <div class="snap-rows">
+        <p class="snap-row"><span>Standard</span><strong>$349</strong></p>
+        <p class="snap-row"><span>Premium</span><strong>$470</strong></p>
+      </div>
+      <p class="snap-line">Every install is USPS-compliant. Mailbox specialists, not handymen — and you don't pay until it's standing straight.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#configurator">Get My Price</a>
+        <a class="btn btn-secondary" href="#packages">Packages</a>
+      </div>
+  </section>
+
+  <section class="tile tile-trust" id="trust">
+    <div class="sec-head">
+        <p class="kicker">Mailbox specialists — RI · MA · CT</p>
+        <h2>Mailbox specialists, <em>not handymen.</em></h2>
+      </div>
+      <ul class="ticks">
+          <li>Every install is USPS-compliant</li>
+          <li>Installed within 3 days of booking</li>
+          <li>Old unit removed and hauled away</li>
+          <li>Open 24/7 — call or text anytime</li>
+        </ul>
+      <p class="trust-line">We install, replace, and restore mailbox posts across northern Rhode Island, nearby Massachusetts, and northeastern Connecticut.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="tel:+14016966857">Call (401) 696-6857</a>
+        <a class="btn btn-primary" href="sms:+14016966857">Text a photo</a>
+      </div>
+  </section>
+
+  <section class="tile tile-paper" id="paperwork">
+    <div class="sec-head">
+      <p class="kicker">The paperwork behind the post</p>
+      <h2>A real business, <em>on paper.</em></h2>
+      <p>NE Post &amp; Polish is a formalized, owner-operated business — not a side gig. Here's what's actually behind every install.</p>
+    </div>
+    <div class="paper-grid">
+      <ul class="ticks paper-ticks">
+        <li><span><strong>Registered Rhode Island trade name</strong> — NE Post &amp; Polish, filed with the RI Secretary of State (Filing No. TN202611003678).</span></li>
+        <li><span><strong>Owner-operated</strong> — Steven Fox quotes, builds, and installs every job himself. You deal with the owner from the first text to the final photo.</span></li>
+        <li><span><strong>Fixed price in writing</strong> — the price confirmed by text before we start is the price you pay: Standard $349, Premium $470, installed.</span></li>
+        <li><span><strong>Dig Safe, every dig</strong> — when a job needs powered digging, we call 811 at least 72 hours ahead, as Rhode Island law requires.</span></li>
+        <li><span><strong>Photo proof</strong> — a photo of your finished install, sent when the job is done.</span></li>
+        <li><span><strong>Real reviews only</strong> — the 5.0 rating at the top of this page is our actual Google rating, from actual customers.</span></li>
       </ul>
-    </div>
-    <div class="hero-photo">
-      <!-- EDIT: hero photo — replace images/rowThreePosts.webp with your own photo -->
-      <img src="images/rowThreePosts.webp" alt="Three finished NE Post &amp; Polish mailbox posts with solar lights">
-    </div>
-  </div>
-</section>
-
-<!-- ================= POSITIONING STRIP ================= -->
-<section class="strip">
-  <div class="wrap">
-    <!-- EDIT: positioning statement -->
-    <p>We don&rsquo;t do gutters, fences, or odd jobs. We do <strong>mailboxes</strong> &mdash; which is exactly why yours will be done right. This is the bar. <em>We set it.</em></p>
-  </div>
-</section>
-
-<!-- ================= SERVICES ================= -->
-<section class="section" id="services">
-  <div class="wrap">
-    <p class="kicker">What we do</p>
-    <!-- EDIT: services headline -->
-    <h2>One specialty: <em>mailbox installation.</em> Three ways we fix it.</h2>
-    <!-- EDIT: services swipe hint — shown on phones only -->
-    <p class="swipe-hint">Swipe to see all three &rarr;</p>
-    <div class="tiles">
-      <article class="tile">
-        <!-- EDIT: service 1 -->
-        <h3>Replace</h3>
-        <p>Full removal and replacement of broken, rusted, outdated, or damaged mailboxes. Old unit hauled away, new one set plumb.</p>
-        <p><strong>You need this if</strong> your post is leaning, rotted, or gone.</p>
-      </article>
-      <article class="tile">
-        <!-- EDIT: service 2 -->
-        <h3>Refresh</h3>
-        <p>Restain and repaint that brings a weathered post back to life. Same post, brand-new first impression.</p>
-        <p><strong>You need this if</strong> your post stands straight but looks tired.</p>
-      </article>
-      <article class="tile">
-        <!-- EDIT: service 3 -->
-        <h3>Recover</h3>
-        <p>Storm or vehicle damage? Priority re-set, done right and USPS-compliant, so your mail never misses a day.</p>
-        <p><strong>You need this if</strong> a plow or a storm took yours out.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= PRICING ================= -->
-<section class="section section-dark" id="pricing">
-  <div class="wrap">
-    <p class="kicker">Pricing</p>
-    <!-- EDIT: pricing headline -->
-    <h2>Fixed prices. <em>No fluctuating quotes.</em></h2>
-    <div class="cards cards-2">
-      <article class="card card-dark">
-        <!-- EDIT: standard package -->
-        <h3>Standard</h3>
-        <p class="price">$349</p>
-        <!-- EDIT: standard package photo — replace images/standard-sticker.webp with your own photo -->
-        <img class="pkg-photo" src="images/standard-sticker.webp" alt="Standard package: wooden post with black metal mailbox, house numbers and reflectors">
+      <div class="card-x spec-card">
+        <h3>Set to USPS guidelines</h3>
+        <svg viewBox="0 0 340 340" role="img" aria-label="Diagram: mailbox door 6 to 8 inches back from the curb, bottom of the box 41 to 45 inches above the road surface">
+          <line x1="124" y1="78" x2="124" y2="316" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 4"/>
+          <line x1="116" y1="78" x2="132" y2="78" stroke="currentColor" stroke-width="1.4"/>
+          <line x1="116" y1="316" x2="132" y2="316" stroke="currentColor" stroke-width="1.4"/>
+          <text x="104" y="197" text-anchor="middle" font-size="7.5" font-weight="700" fill="currentColor" transform="rotate(-90 104 197)">41–45&#8243; from road surface</text>
+          <line x1="238" y1="40" x2="256" y2="40" stroke="currentColor" stroke-width="1.4" stroke-dasharray="4 4"/>
+          <text x="247" y="30" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor">6–8&#8243;</text>
+          <rect x="150" y="52" width="88" height="26" rx="13" style="fill:var(--green)"/>
+          <circle cx="229" cy="65" r="2.6" fill="#F2F0E6"/>
+          <rect x="176" y="78" width="9" height="238" style="fill:var(--copper)"/>
+          <rect x="256" y="298" width="12" height="18" fill="currentColor" opacity=".45"/>
+          <line x1="10" y1="316" x2="330" y2="316" stroke="currentColor" stroke-width="2"/>
+          <text x="300" y="336" text-anchor="middle" font-size="11" fill="currentColor">road</text>
+          <text x="262" y="284" text-anchor="middle" font-size="11" fill="currentColor">curb</text>
+        </svg>
         <ul>
-          <li>Quality mailbox, assembled in our shop</li>
-          <li>House numbers &amp; hardware</li>
-          <li>Reflectors</li>
-          <li>Full install, old unit hauled away</li>
+          <li><strong>41–45″</strong> from the road surface to the bottom of the box — the point of mail entry.</li>
+          <li><strong>6–8″</strong> back from the curb to the front of the box.</li>
+          <li><strong>Breakaway support</strong> — a 4×4 wood post buried no more than 24″, so it yields on impact instead of becoming a hazard.</li>
         </ul>
-      </article>
-      <article class="card card-dark card-featured">
-        <!-- EDIT: premium package -->
-        <h3>Premium</h3>
-        <p class="price">$470</p>
-        <!-- EDIT: premium package photo — replace images/premium-sticker.webp with your own photo -->
-        <img class="pkg-photo" src="images/premium-sticker.webp" alt="Premium package: custom-painted posts with decorative caps, solar lights and hangers">
-        <ul>
-          <li>Custom paint or stain, your colors</li>
-          <li>Mailbox style &amp; color of your choice</li>
-          <li>Premium numbers &amp; hardware</li>
-          <li>Premium 4&ndash;6&Prime; metal base, hanger &amp; solar light fixtures</li>
-        </ul>
-      </article>
+        <p class="spec-note">Installed to USPS guidelines on every job. USPS approves mailbox products — it doesn't certify installers, and we won't pretend otherwise.</p>
+      </div>
     </div>
-    <!-- EDIT: compliance note -->
-    <p class="fineprint">Every install is USPS-compliant. Mailbox specialists, not handymen &mdash; and you don&rsquo;t pay until it&rsquo;s standing straight.</p>
-    <!-- EDIT: duo aside — Post & Polish banter under pricing; edit the lines, keep the voices -->
-    <aside class="duo-aside">
-      <p><span class="who post">Post:</span> "Fixed prices. The number you see is the number you pay."</p>
-      <p><span class="who polish">Polish:</span> "A fiscal covenant, if you will."</p>
-      <p><span class="who post">Post:</span> "&hellip;and what he means to say — no nickel-and-diming."</p>
-    </aside>
-  </div>
-</section>
+  </section>
 
-<!-- ================= MULTI-UNIT ================= -->
-<section class="section" id="multiunit">
-  <div class="wrap">
-    <p class="kicker">Landlords &amp; property managers</p>
-    <!-- EDIT: multi-unit headline -->
-    <h2>One post. <em>Every tenant's mail.</em></h2>
-    <!-- EDIT: multi-unit intro -->
-    <p class="lede">One sturdy post carrying 2&ndash;4 boxes. Code-compliant, plow-tough, and one call when anything needs fixing.</p>
-    <div class="cards cards-2">
-      <article class="card">
-        <!-- EDIT: standard multi-unit tier -->
-        <h3>Standard</h3>
-        <p class="price">$449&ndash;$849</p>
-        <ul>
-          <li>Duplex, 2 boxes &mdash; $449</li>
-          <li>Triplex, 3 boxes &mdash; $649</li>
-          <li>Quad, 4 boxes &mdash; $849</li>
-          <li>Quality mailboxes, numbers &amp; hardware, reflectors</li>
-          <li>Full install, old unit hauled away</li>
-        </ul>
-      </article>
-      <article class="card card-featured">
-        <!-- EDIT: corbel multi-unit tier -->
-        <h3>Corbel</h3>
-        <p class="price">$549&ndash;$899</p>
-        <ul>
-          <li>Duplex, 2 boxes &mdash; $549</li>
-          <li>Triplex, 3 boxes &mdash; $749</li>
-          <li>Quad, 4 boxes &mdash; $899</li>
-          <li>Timber-frame craft build, custom stain, premium numbers &amp; hardware</li>
-          <li>Full install, old unit hauled away</li>
-        </ul>
-      </article>
-    </div>
-    <!-- EDIT: multi-unit note -->
-    <p class="fineprint">Every install is USPS-compliant. One post, one visit, one call. Need five or more boxes? Ask for a quote.</p>
-  </div>
-</section>
-
-<!-- ================= DISCOUNTS ================= -->
-<section class="section section-dark" id="volume">
-  <div class="wrap">
-    <p class="kicker">Discounts</p>
-    <!-- EDIT: discounts headline -->
-    <h2>Serving those who serve, <em>saving on every street.</em></h2>
-    <!-- EDIT: discounts intro -->
-    <p class="lede">Book 2 or more installs in one visit and the volume discount hits every post. Military members, veterans, and first responders take 5% off every install, every time &mdash; just mention it when you book.</p>
-    <div class="cards">
-      <article class="card card-dark">
-        <!-- EDIT: volume tier 1 -->
-        <h3>2&ndash;4 installs</h3>
-        <p class="price">10% off</p>
-        <ul>
-          <li>Every install booked in the same visit</li>
-          <li>Same work, same fixed pricing</li>
-          <li>Discount on each post</li>
-        </ul>
-      </article>
-      <article class="card card-dark card-featured">
-        <!-- EDIT: volume tier 2 -->
-        <h3>5+ installs</h3>
-        <p class="price">15% off</p>
-        <ul>
-          <li>The builder rate</li>
-          <li>Whole developments &amp; rental rows</li>
-          <li>Multi-building jobs, one visit</li>
-        </ul>
-      </article>
-      <article class="card card-dark">
-        <!-- EDIT: service discount -->
-        <h3>Military &amp; first responders</h3>
-        <p class="price">5% off</p>
-        <ul>
-          <li>Active duty, veterans &amp; first responders</li>
-          <li>Every install, every time</li>
-          <li>Just mention it when you book</li>
-        </ul>
-      </article>
-    </div>
-    <!-- EDIT: discounts note -->
-    <p class="fineprint">Volume discount applies per install when booked together in one visit. Discounts don&rsquo;t combine &mdash; you get whichever saves you more. Every install USPS-compliant &mdash; and you don&rsquo;t pay until it&rsquo;s standing straight.</p>
-  </div>
-</section>
-
-<!-- ================= HOW IT WORKS ================= -->
-<section class="section" id="how">
-  <div class="wrap">
-    <p class="kicker">How it works</p>
-    <!-- EDIT: how-it-works headline -->
-    <h2>Easy as <em>one, two, three.</em></h2>
-    <div class="tiles">
-      <article class="tile">
-        <!-- EDIT: step 1 -->
-        <h3>1. Reach out</h3>
-        <p>Call, text, or email. Tell us what your post looks like now and what you're after.</p>
-      </article>
-      <article class="tile">
-        <!-- EDIT: step 2 -->
-        <h3>2. Pick your look</h3>
-        <p>We confirm the style, finish, and details up front. Fixed price, no surprises.</p>
-      </article>
-      <article class="tile">
-        <!-- EDIT: step 3 -->
-        <h3>3. We handle the rest</h3>
-        <p>Full install, old unit hauled away. Your Saturday stays yours.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= WORK ================= -->
-<section class="section" id="work">
-  <div class="wrap">
-    <p class="kicker">Recent work</p>
-    <!-- EDIT: gallery headline -->
-    <h2>Built by hand. <em>Set to last.</em></h2>
-    <!-- EDIT: gallery — swipe sideways on mobile; swap any photo by replacing the file in images/ (keep the name or update it here) -->
-    <div class="gallery-strip">
-      <figure><img src="images/pereira-before.webp" alt="Rotted post and rusted mailbox before replacement, Scituate RI"><figcaption>Before — rotted post, rusted box. Scituate, RI.</figcaption></figure>
-      <figure><img src="images/pereira-after.webp" alt="New post and mailbox installed, set solid and level"><figcaption>After — new post, new mailbox, set solid and level.</figcaption></figure>
-      <figure><img src="images/driveway.webp" alt="Finished mailbox install at the end of a driveway"></figure>
-      <figure><img src="images/charredFrame.webp" alt="Charred-stain finish on a custom bracket"></figure>
-      <figure><img src="images/carDisplay.webp" alt="Custom garage-themed post with diecast Mustang display"></figure>
-      <figure><img src="images/stain.webp" alt="Stain work in the shop"></figure>
-      <figure><img src="images/tools.webp" alt="Tools of the trade"></figure>
-      <figure><img src="images/rowThreePosts.webp" alt="Row of finished posts ready for install"></figure>
-      <figure><img src="images/displayPosts.webp" alt="Finished posts in white, black, and red stain finishes"></figure>
-      <figure><img src="images/displayMailboxes.webp" alt="Mailbox options on display"></figure>
-      <figure><img src="images/displaySign.webp" alt="Post and Polish display with finished posts and mailboxes"></figure>
-      <figure><img src="images/premiumPosts.webp" alt="Mailbox mounted on post with solar lights and flower basket"></figure>
-      <figure><img src="images/charredPost.webp" alt="Charred-finish post standing in the sunlight"></figure>
-      <figure><img src="images/charredDetail.webp" alt="Close-up of charred wood joinery"></figure>
-    </div>
-    <!-- EDIT: duo aside — Post & Polish banter under the gallery; edit the lines, keep the voices -->
-    <aside class="duo-aside">
-      <p><span class="who polish">Polish:</span> "Shou sugi ban — fire-charred timber sealing. Armor, not decoration."</p>
-      <p><span class="who post">Post:</span> "Translation — we set it on fire. On purpose."</p>
-    </aside>
-    <!-- EDIT: shop standard — Steven's signed line; edit the words, keep the signature -->
-    <aside class="shop-sign">
-      <p>&ldquo;If it doesn&rsquo;t meet this standard, it doesn&rsquo;t leave the shop.&rdquo;</p>
-      <p class="sig">&mdash; Steven Fox, NE Post &amp; Polish</p>
-    </aside>
-  </div>
-</section>
-
-<!-- ================= FAQ ================= -->
-<section class="section" id="faq">
-  <div class="wrap">
-    <p class="kicker">Two voices. Zero sales pitch.</p>
-    <!-- EDIT: faq headline -->
-    <h2>Ask <em>Post &amp; Polish.</em></h2>
-    <!-- EDIT: faq intro — the duo's intro line; the voiced Q&A lives in ask.html -->
-    <p class="lede"><strong>Post</strong> is the builder — plain-spoken, fixed prices, no hassle. <strong>Polish</strong> is the craftsman — the fancy words behind why it&rsquo;s done right. Tap below and they&rsquo;ll answer your question out loud, in character.</p>
-    <div class="hero-cta">
-      <a class="btn btn-gold" href="ask.html">Ask Post &amp; Polish — hear the answers</a>
-    </div>
-    <!-- EDIT: faq — tap a question to expand; edit the questions and answers below -->
-    <div class="faq-list">
-      <details>
-        <summary>Do I need to be home?</summary>
-        <p>No. We confirm the details by phone, do the work, and haul the old unit away.</p>
-      </details>
-      <details>
-        <summary>How long does it take?</summary>
-        <p>Most installs are finished in a single visit.</p>
-      </details>
-      <details>
-        <summary>Is it USPS-compliant?</summary>
-        <p>Every install, every time.</p>
-      </details>
-      <details>
-        <summary>What areas do you cover?</summary>
-        <p>Northern Rhode Island, nearby Massachusetts, and northeastern Connecticut. Full town list in the footer.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- ================= QUOTE ================= -->
-<section class="section" id="quote">
-  <div class="wrap quote-grid">
-    <div>
-      <p class="kicker">Get a quote</p>
-      <!-- EDIT: quote headline -->
-      <h2>A firm price, <em>before we visit.</em></h2>
-      <!-- EDIT: quote intro -->
-      <p class="lede">Tell us what you need and attach a photo. We&rsquo;ll reply with an all-inclusive price &mdash; no estimator visit, no pressure.</p>
-      <!-- EDIT: duo nudge — points hesitant visitors at the voiced Q&A -->
-      <p class="duo-nudge">Nervous about the price? <a href="ask.html">Ask these two anything</a> — they&rsquo;ll talk you through it.</p>
-      <ol class="quote-steps">
-        <li><strong>1.</strong> You send the details and a photo.</li>
-        <li><strong>2.</strong> We reply with a firm, all-inclusive price.</li>
-        <li><strong>3.</strong> Pick a day &mdash; done in one visit.</li>
-      </ol>
-    </div>
-    <form class="quote-form" action="https://formsubmit.co/0b0eb6f525b3ac95c3cdff1d99443f09" method="POST" enctype="multipart/form-data">
-      <!-- EDIT: quote form — requests go to Nepostandpolish@gmail.com through FormSubmit. The code in action= above is the private FormSubmit endpoint (keeps the email hidden from bots) — don't change it; ask Phoenix to reroute the address. -->
-      <input type="hidden" name="_subject" value="New quote request &mdash; NE Post &amp; Polish">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="true">
-      <input type="text" name="_honey" style="display:none">
-      <input type="hidden" name="_next" value="https://postandpolish.org/thanks.html">
-      <div class="field-row">
-        <div class="field">
-          <label for="q-name">Name *</label>
-          <input id="q-name" type="text" name="Name" required>
+  <section id="configurator" class="tile tile-config">
+    <div class="tile-in">
+      <div class="sec-head">
+        <p class="kicker">Build yours — store-bought, pick and choose</p>
+        <h2>Pick exactly what <em>you want.</em></h2>
+        <p>Pick your post, your mailbox, your numbers and add-ons from the store — the fun part is yours. Already bought it? We install it. Haven't bought it yet? Steven grabs it at exact store price, receipt in your hand, and charges the install only. Tap your picks, text them over, and we'll reply with one fixed install price in writing.</p>
+      </div>
+      <div class="mode-tabs" role="tablist" aria-label="Build Yours mode">
+        <button type="button" class="mode-tab" role="tab" id="modetab-home" aria-selected="true" aria-controls="modepanel-home" data-modetarget="modepanel-home">Homeowner</button>
+        <button type="button" class="mode-tab" role="tab" id="modetab-landlord" aria-selected="false" aria-controls="modepanel-landlord" data-modetarget="modepanel-landlord" tabindex="-1">Landlord</button>
+        <button type="button" class="mode-tab" role="tab" id="modetab-store" aria-selected="false" aria-controls="modepanel-store" data-modetarget="modepanel-store" tabindex="-1">Store-bought install</button>
+      </div>
+      <div class="mode-panel is-active" id="modepanel-home" role="tabpanel" aria-labelledby="modetab-home">
+        <div id="homeWheelsSlot"><div id="wheelsBlock">
+<div class="build-tabs" role="tablist" aria-label="Build Yours categories">
+        <button type="button" class="build-tab" role="tab" id="tab-post" aria-selected="true" aria-controls="buildrow-post" data-tabtarget="buildrow-post">Posts</button>
+        <button type="button" class="build-tab" role="tab" id="tab-mailbox" aria-selected="false" aria-controls="buildrow-mailbox" data-tabtarget="buildrow-mailbox">Mailboxes</button>
+        <button type="button" class="build-tab" role="tab" id="tab-numbers" aria-selected="false" aria-controls="buildrow-numbers" data-tabtarget="buildrow-numbers">Numbers &amp; safety</button>
+        <button type="button" class="build-tab" role="tab" id="tab-addons" aria-selected="false" aria-controls="buildrow-addons" data-tabtarget="buildrow-addons">Add-ons</button>
+      </div>
+            <div class="build-row is-active" id="buildrow-post" role="tabpanel" aria-labelledby="tab-post">
+        <div class="build-row-head">
+          <span class="step-no">1</span>
+          <h3>Pick a post</h3>
+          <span class="pick-hint">Pick one</span>
         </div>
-        <div class="field">
-          <label for="q-phone">Phone *</label>
-          <input id="q-phone" type="tel" name="Phone" required>
+        <div class="wheel" data-group="post" data-multi="false">
+          <div class="wheel-stage" aria-label="Pick a post wheel — drag sideways or use the arrows">
+            <div class="wheel-hub" aria-hidden="true"></div>
+            <div class="wheel-ring">
+              <button type="button" class="wheel-slot" data-index="0" data-label="Classic wood crossarm post kit" aria-label="Show Classic wood crossarm post kit">
+                <span class="slot-visual"><img src="assets/post-wood-crossarm.webp" alt="Wood crossarm mailbox post installed at a curb" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Classic wood crossarm post kit</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="1" data-label="Cedar post" aria-label="Show Cedar post">
+                <span class="slot-visual"><img src="assets/post-store-kit-cart.webp" alt="Cedar crossarm post kit on a store cart" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Cedar post</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="2" data-label="Vinyl post kit" aria-label="Show Vinyl post kit">
+                <span class="slot-visual"><svg viewBox="0 0 76 60" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 55h60"/><rect x="25" y="20" width="10" height="35" fill="#F2F0E6"/><path d="M18 20h30"/><rect x="36" y="8" width="31" height="14" rx="7" fill="currentColor" stroke="none" opacity=".9"/></svg></span>
+                <span class="slot-name">Vinyl post kit</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="3" data-label="Black metal post" aria-label="Show Black metal post">
+                <span class="slot-visual"><img src="assets/post-metal-scroll.webp" alt="Black metal mailbox post with scroll detail" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Black metal post</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              
+              <button type="button" class="wheel-slot" data-index="4" data-label="Already bought a post — install-only" aria-label="Show Already bought one? Install-only works too">
+                <span class="slot-visual"><svg viewBox="0 0 76 60" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 55h60"/><path d="M26 55V22h22" stroke-dasharray="5 4"/><rect x="36" y="9" width="31" height="14" rx="7" fill="currentColor" stroke="none" opacity=".5"/><path d="M50 36l9 9M59 36v9h-9z" fill="currentColor" stroke="none"/></svg></span>
+                <span class="slot-name">Already bought one? Install-only works too</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+            </div>
+          </div>
+          <div class="wheel-nav">
+            <button type="button" class="wheel-arrow prev" aria-label="Previous item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+            <span class="wheel-dots"><button type="button" class="wheel-dot" data-index="0" aria-label="Show Classic wood crossarm post kit"></button><button type="button" class="wheel-dot" data-index="1" aria-label="Show Cedar post"></button><button type="button" class="wheel-dot" data-index="2" aria-label="Show Vinyl post kit"></button><button type="button" class="wheel-dot" data-index="3" aria-label="Show Black metal post"></button><button type="button" class="wheel-dot" data-index="4" aria-label="Show Already bought one? Install-only works too"></button></span>
+            <span class="wheel-count" aria-hidden="true">1 of 5</span>
+            <button type="button" class="wheel-arrow next" aria-label="Next item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg></button>
+          </div>
+          <div class="wheel-panels">
+            <div class="wheel-info card-x" data-index="0">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Classic wood crossarm post kit</h4>
+              <p class="wp-detail">The classic store kit — post with a crossarm for the box.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <p class="opt-example"><span class="ex-label">Example at the store</span><a href="https://www.homedepot.com/p/Gibraltar-Mailboxes-Cedar-Deluxe-Drive-In-Crossarm-Mailbox-Post-Kit-Natural-Finish-DPKX0000/100170234" target="_blank" rel="noopener">Gibraltar Cedar Deluxe Drive-In Crossarm Kit</a> — Home Depot — $51.49</p>
+              <button type="button" class="btn btn-primary pick-btn" data-group="post" data-label="Classic wood crossarm post kit" data-multi="false" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="1">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Cedar post</h4>
+              <p class="wp-detail">Warm cedar post, naturally weather-resistant.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <p class="opt-example"><span class="ex-label">Example at the store</span><a href="https://www.homedepot.com/p/Gibraltar-Mailboxes-Cedar-Drive-in-Top-Mount-Mailbox-Post-Natural-Finish-DPK00000/100190193" target="_blank" rel="noopener">Gibraltar Cedar Drive-In Top Mount Post</a> — Home Depot</p>
+              <button type="button" class="btn btn-primary pick-btn" data-group="post" data-label="Cedar post" data-multi="false" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="2">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Vinyl post kit</h4>
+              <p class="wp-detail">Clean vinyl kit that slips together, no painting.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <p class="opt-example"><span class="ex-label">Example at the store</span><a href="https://www.lowes.com/pd/Gibraltar-Mailboxes-Whitley-4-x-4-White-Polymer-Mailbox-Post/1000098424" target="_blank" rel="noopener">Gibraltar Whitley 4x4 White Polymer Post</a> — Lowe's</p>
+              <button type="button" class="btn btn-primary pick-btn" data-group="post" data-label="Vinyl post kit" data-multi="false" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="3">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Black metal post</h4>
+              <p class="wp-detail">Slim black metal post, simple and sturdy.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <p class="opt-example"><span class="ex-label">Example at the store</span>Architectural Mailboxes Landover Aluminum Post, Black — Lowe's</p>
+              <button type="button" class="btn btn-primary pick-btn" data-group="post" data-label="Black metal post" data-multi="false" aria-pressed="false">Select this one</button>
+            </div>
+            
+            <div class="wheel-info card-x" data-index="4">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Already bought one? Install-only works too</h4>
+              <p class="wp-detail">Your post is already in the garage? That works too — we set it right.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="post" data-label="Already bought a post — install-only" data-multi="false" aria-pressed="false">Select this one</button>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="field">
-        <label for="q-town">Town *</label>
-        <input id="q-town" type="text" name="Town" placeholder="e.g. Burrillville" required>
-      </div>
-      <div class="field-row">
-        <div class="field">
-          <label for="q-service">What do you need?</label>
-          <select id="q-service" name="Service">
-            <option>Full replacement</option>
-            <option>Refresh the look</option>
-            <option>Storm or plow damage</option>
-            <option>Not sure</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="q-package">Package</label>
-          <select id="q-package" name="Package">
-            <option>Not sure yet</option>
-            <option>Standard &mdash; $349</option>
-            <option>Premium &mdash; $470</option>
-            <option>Standard Multi-Unit &mdash; Duplex $449</option>
-            <option>Standard Multi-Unit &mdash; Triplex $649</option>
-            <option>Standard Multi-Unit &mdash; Quad $849</option>
-            <option>Corbel Multi-Unit &mdash; Duplex $549</option>
-            <option>Corbel Multi-Unit &mdash; Triplex $749</option>
-            <option>Corbel Multi-Unit &mdash; Quad $899</option>
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label for="q-photo">Photo of your current mailbox</label>
-        <input id="q-photo" type="file" name="Photo" accept="image/*">
-      </div>
-      <div class="field">
-        <label for="q-notes">Anything we should know?</label>
-        <textarea id="q-notes" name="Details" placeholder="Leaning, rotted, HOA rules, gate code&hellip;"></textarea>
-      </div>
-      <button class="btn btn-gold" type="submit">Request my quote</button>
-      <p class="fineprint">We reply fast &mdash; usually same day.</p>
-    </form>
-  </div>
-</section>
 
-<!-- ================= CONTACT ================= -->
-<section class="section section-dark" id="contact">
-  <div class="wrap contact-grid">
-    <div>
-      <p class="kicker">Book a visit</p>
-      <!-- EDIT: contact headline -->
-      <h2>What does your <em>curb need?</em></h2>
-      <!-- EDIT: contact intro -->
-      <p class="lede">Send a photo of your mailbox and we&rsquo;ll quote it. No estimator visit, no pressure.</p>
-      <div class="hero-cta">
-        <a class="btn btn-gold" href="tel:+14016966857">Call (401) 696-6857</a>
-        <!-- EDIT: email address -->
-        <a class="btn btn-ghost" href="mailto:Nepostandpolish@gmail.com">Email us</a>
+      <div class="build-row" id="buildrow-mailbox" role="tabpanel" aria-labelledby="tab-mailbox">
+        <div class="build-row-head">
+          <span class="step-no">2</span>
+          <h3>Pick a mailbox</h3>
+          <span class="pick-hint">Pick one</span>
+        </div>
+        <div class="wheel" data-group="mailbox" data-multi="false">
+          <div class="wheel-stage" aria-label="Pick a mailbox wheel — drag sideways or use the arrows">
+            <div class="wheel-hub" aria-hidden="true"></div>
+            <div class="wheel-ring">
+              <button type="button" class="wheel-slot" data-index="0" data-label="Standard black steel" aria-label="Show Standard black steel">
+                <span class="slot-visual"><img src="assets/mb-steelcity.webp" alt="Standard black steel mailbox" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Standard black steel</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="1" data-label="Large / XL black steel" aria-label="Show Large / XL black steel">
+                <span class="slot-visual"><img src="assets/mb-xl-black.webp" alt="Large black steel mailbox installed at a curb" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Large / XL black steel</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="2" data-label="Cambridge — black or bronze" aria-label="Show Cambridge — black or bronze">
+                <span class="slot-visual"><img src="assets/mb-cambridge-black.webp" alt="Cambridge black mailbox with a bar-pull door" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Cambridge — black or bronze</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="3" data-label="Bellevue Large" aria-label="Show Bellevue Large">
+                <span class="slot-visual"><img src="assets/mb-bellevue-black.webp" alt="Bellevue large black mailbox" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Bellevue Large</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="4" data-label="Carlton pewter" aria-label="Show Carlton pewter">
+                <span class="slot-visual"><img src="assets/mb-carlton-pewter.webp" alt="Carlton pewter mailbox with a raised U.S. MAIL door" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Carlton pewter</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="5" data-label="Oasis TriBolt — locking" aria-label="Show Oasis TriBolt — locking">
+                <span class="slot-visual"><img src="assets/mb-tribolt-locking.webp" alt="Oasis TriBolt locking mailbox" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Oasis TriBolt — locking</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+            </div>
+          </div>
+          <div class="wheel-nav">
+            <button type="button" class="wheel-arrow prev" aria-label="Previous item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+            <span class="wheel-dots"><button type="button" class="wheel-dot" data-index="0" aria-label="Show Standard black steel"></button><button type="button" class="wheel-dot" data-index="1" aria-label="Show Large / XL black steel"></button><button type="button" class="wheel-dot" data-index="2" aria-label="Show Cambridge — black or bronze"></button><button type="button" class="wheel-dot" data-index="3" aria-label="Show Bellevue Large"></button><button type="button" class="wheel-dot" data-index="4" aria-label="Show Carlton pewter"></button><button type="button" class="wheel-dot" data-index="5" aria-label="Show Oasis TriBolt — locking"></button></span>
+            <span class="wheel-count" aria-hidden="true">1 of 6</span>
+            <button type="button" class="wheel-arrow next" aria-label="Next item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg></button>
+          </div>
+          <div class="wheel-panels">
+            <div class="wheel-info card-x" data-index="0">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Standard black steel</h4>
+              <p class="wp-detail">The standard black steel box you'll find in every store aisle.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <p class="opt-example"><span class="ex-label">Example at the store</span><a href="https://www.lowes.com/pd/Gibraltar-Mailboxes-Elite-6-9-in-W-x-8-9-in-H-Metal-White-Post-Mount-Mailbox/1000096542" target="_blank" rel="noopener">Gibraltar Elite Standard Steel</a> — Lowe's</p>
+              <button type="button" class="btn btn-primary pick-btn" data-group="mailbox" data-label="Standard black steel" data-multi="false" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="1">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Large / XL black steel</h4>
+              <p class="wp-detail">Bigger steel box for packages and heavy mail days.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <p class="opt-example"><span class="ex-label">Example at the store</span><a href="https://www.homedepot.com/p/Architectural-Mailboxes-Garrison-Venetian-Bronze-Large-Steel-Post-Mount-Mailbox-GM160VBAM/321699139" target="_blank" rel="noopener">Architectural Mailboxes Garrison, Venetian Bronze</a> — Home Depot — $84.99</p>
+              <button type="button" class="btn btn-primary pick-btn" data-group="mailbox" data-label="Large / XL black steel" data-multi="false" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="2">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Cambridge — black or bronze</h4>
+              <p class="wp-detail">Steel box with a bar-pull door — pick black or rubbed bronze on the shelf.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <p class="opt-example"><span class="ex-label">Example at the store</span>Architectural Mailboxes Cambridge — Lowe's — $42.98</p>
+              <button type="button" class="btn btn-primary pick-btn" data-group="mailbox" data-label="Cambridge — black or bronze" data-multi="false" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="3">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Bellevue Large</h4>
+              <p class="wp-detail">Large satin-black steel box with a clean, plain door.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <p class="opt-example"><span class="ex-label">Example at the store</span>Architectural Mailboxes Bellevue Large — Lowe's — $94.98</p>
+              <button type="button" class="btn btn-primary pick-btn" data-group="mailbox" data-label="Bellevue Large" data-multi="false" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="4">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Carlton pewter</h4>
+              <p class="wp-detail">Pewter-finish steel box with the raised U.S. MAIL door.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <p class="opt-example"><span class="ex-label">Example at the store</span>Postal PRO Carlton — Lowe's — $59.98</p>
+              <button type="button" class="btn btn-primary pick-btn" data-group="mailbox" data-label="Carlton pewter" data-multi="false" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="5">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Oasis TriBolt — locking</h4>
+              <p class="wp-detail">Locking box with a three-point lock — packages drop in, mail stays put.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <p class="opt-example"><span class="ex-label">Example at the store</span>Architectural Mailboxes Oasis TriBolt — Lowe's — $139</p>
+              <button type="button" class="btn btn-primary pick-btn" data-group="mailbox" data-label="Oasis TriBolt — locking" data-multi="false" aria-pressed="false">Select this one</button>
+            </div>
+          </div>
+        </div>
+        <p class="color-note">Color choice: black, white, bronze, green, and more in store — pick the color when you pick the box.</p>
+      </div>
+
+      <div class="build-row" id="buildrow-numbers" role="tabpanel" aria-labelledby="tab-numbers">
+        <div class="build-row-head">
+          <span class="step-no">3</span>
+          <h3>Numbers &amp; safety</h3>
+          <span class="pick-hint">Pick any</span>
+        </div>
+        <div class="wheel" data-group="numbers" data-multi="true">
+          <div class="wheel-stage" aria-label="Numbers &amp; safety wheel — drag sideways or use the arrows">
+            <div class="wheel-hub" aria-hidden="true"></div>
+            <div class="wheel-ring">
+              <button type="button" class="wheel-slot" data-index="0" data-label="Standard house numbers" aria-label="Show Standard house numbers">
+                <span class="slot-visual"><img src="assets/numbers-standard.webp" alt="House numbers on a black mailbox" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Standard house numbers</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="1" data-label="Reflective house numbers" aria-label="Show Reflective house numbers">
+                <span class="slot-visual"><img src="assets/numbers-reflective-sign.webp" alt="Reflective house number sign on a mailbox post" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Reflective house numbers</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="2" data-label="Premium metal numbers" aria-label="Show Premium metal numbers">
+                <span class="slot-visual"><svg viewBox="0 0 76 60" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><text x="38" y="40" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-weight="700" font-size="30" fill="#C07F33" stroke="none">123</text><path d="M16 48h44"/></svg></span>
+                <span class="slot-name">Premium metal numbers</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="3" data-label="Solar LED address plaque" aria-label="Show Solar LED address plaque">
+                <span class="slot-visual"><svg viewBox="0 0 76 60" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="20" width="48" height="22" rx="5"/><text x="38" y="37" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-weight="700" font-size="15" fill="currentColor" stroke="none">123</text><circle cx="60" cy="10" r="4" fill="#D9930D" stroke="none"/><path d="M60 2v3M52 6l2 2M68 6l-2 2"/></svg></span>
+                <span class="slot-name">Solar LED address plaque</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="4" data-label="Reflector set" aria-label="Show Reflector set">
+                <span class="slot-visual"><svg viewBox="0 0 76 60" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 14l8 10-8 10-8-10z" fill="#B3402A" stroke="none"/><path d="M52 14l8 10-8 10-8-10z" fill="#D9930D" stroke="none"/><path d="M14 50h48" stroke-dasharray="4 5"/></svg></span>
+                <span class="slot-name">Reflector set</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+            </div>
+          </div>
+          <div class="wheel-nav">
+            <button type="button" class="wheel-arrow prev" aria-label="Previous item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+            <span class="wheel-dots"><button type="button" class="wheel-dot" data-index="0" aria-label="Show Standard house numbers"></button><button type="button" class="wheel-dot" data-index="1" aria-label="Show Reflective house numbers"></button><button type="button" class="wheel-dot" data-index="2" aria-label="Show Premium metal numbers"></button><button type="button" class="wheel-dot" data-index="3" aria-label="Show Solar LED address plaque"></button><button type="button" class="wheel-dot" data-index="4" aria-label="Show Reflector set"></button></span>
+            <span class="wheel-count" aria-hidden="true">1 of 5</span>
+            <button type="button" class="wheel-arrow next" aria-label="Next item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg></button>
+          </div>
+          <div class="wheel-panels">
+            <div class="wheel-info card-x" data-index="0">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Standard house numbers</h4>
+              <p class="wp-detail">Clear, readable numbers for the post or box.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="numbers" data-label="Standard house numbers" data-multi="true" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="1">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Reflective house numbers</h4>
+              <p class="wp-detail">Numbers that catch headlights after dark.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="numbers" data-label="Reflective house numbers" data-multi="true" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="2">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Premium metal numbers</h4>
+              <p class="wp-detail">Heavier metal numbers with a finished look.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="numbers" data-label="Premium metal numbers" data-multi="true" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="3">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Solar LED address plaque</h4>
+              <p class="wp-detail">Lit address plaque, visible after dark.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="numbers" data-label="Solar LED address plaque" data-multi="true" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="4">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Reflector set</h4>
+              <p class="wp-detail">Road-facing reflectors for night visibility.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="numbers" data-label="Reflector set" data-multi="true" aria-pressed="false">Select this one</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="build-row" id="buildrow-addons" role="tabpanel" aria-labelledby="tab-addons">
+        <div class="build-row-head">
+          <span class="step-no">4</span>
+          <h3>Add-ons</h3>
+          <span class="pick-hint">Pick any</span>
+        </div>
+        <div class="wheel" data-group="addons" data-multi="true">
+          <div class="wheel-stage" aria-label="Add-ons wheel — drag sideways or use the arrows">
+            <div class="wheel-hub" aria-hidden="true"></div>
+            <div class="wheel-ring">
+              <button type="button" class="wheel-slot" data-index="0" data-label="Solar post light" aria-label="Show Solar post light">
+                <span class="slot-visual"><img src="assets/addon-solar-caps.webp" alt="Solar lights mounted on mailbox posts" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Solar post light</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="1" data-label="Flower hanger / planter bracket" aria-label="Show Flower hanger / planter bracket">
+                <span class="slot-visual"><img src="assets/addon-flower-hanger.webp" alt="Mailbox post with flower hanger brackets and a planter" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Flower hanger / planter bracket</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="2" data-label="Newspaper tube" aria-label="Show Newspaper tube">
+                <span class="slot-visual"><svg viewBox="0 0 76 60" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="14" width="44" height="20" rx="10" fill="currentColor" stroke="none" opacity=".9"/><rect x="18" y="38" width="40" height="11" rx="5.5"/><ellipse cx="18" cy="43.5" rx="3" ry="5.5" fill="currentColor" stroke="none" opacity=".7"/><path d="M64 20v-7" stroke="#B3402A"/></svg></span>
+                <span class="slot-name">Newspaper tube</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="3" data-label="Locking insert" aria-label="Show Locking insert">
+                <span class="slot-visual"><svg viewBox="0 0 76 60" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="14" width="48" height="32" rx="10" fill="currentColor" stroke="none" opacity=".9"/><rect x="24" y="24" width="28" height="6" rx="3" fill="#F2F0E6" stroke="none"/><rect x="33" y="34" width="10" height="8" rx="2" fill="#C07F33" stroke="none"/></svg></span>
+                <span class="slot-name">Locking insert</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="4" data-label="Metal base plate" aria-label="Show Metal base plate">
+                <span class="slot-visual"><svg viewBox="0 0 76 60" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M38 46V10"/><path d="M26 18h24"/><rect x="20" y="46" width="36" height="8" rx="3" fill="currentColor" stroke="none" opacity=".9"/><circle cx="27" cy="50" r="1.6" fill="#F2F0E6" stroke="none"/><circle cx="49" cy="50" r="1.6" fill="#F2F0E6" stroke="none"/></svg></span>
+                <span class="slot-name">Metal base plate</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+              <button type="button" class="wheel-slot" data-index="5" data-label="Mulch ring at the base" aria-label="Show Mulch ring at the base">
+                <span class="slot-visual"><img src="assets/addon-mulch-ring.webp" alt="Mailbox post with a mulch ring at its base" loading="lazy" decoding="async" /></span>
+                <span class="slot-name">Mulch ring at the base</span>
+                <span class="slot-check" aria-hidden="true">✓</span>
+              </button>
+            </div>
+          </div>
+          <div class="wheel-nav">
+            <button type="button" class="wheel-arrow prev" aria-label="Previous item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button>
+            <span class="wheel-dots"><button type="button" class="wheel-dot" data-index="0" aria-label="Show Solar post light"></button><button type="button" class="wheel-dot" data-index="1" aria-label="Show Flower hanger / planter bracket"></button><button type="button" class="wheel-dot" data-index="2" aria-label="Show Newspaper tube"></button><button type="button" class="wheel-dot" data-index="3" aria-label="Show Locking insert"></button><button type="button" class="wheel-dot" data-index="4" aria-label="Show Metal base plate"></button><button type="button" class="wheel-dot" data-index="5" aria-label="Show Mulch ring at the base"></button></span>
+            <span class="wheel-count" aria-hidden="true">1 of 6</span>
+            <button type="button" class="wheel-arrow next" aria-label="Next item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg></button>
+          </div>
+          <div class="wheel-panels">
+            <div class="wheel-info card-x" data-index="0">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Solar post light</h4>
+              <p class="wp-detail">Solar light that mounts on the post.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="addons" data-label="Solar post light" data-multi="true" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="1">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Flower hanger / planter bracket</h4>
+              <p class="wp-detail">Bracket for a hanging basket or planter.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="addons" data-label="Flower hanger / planter bracket" data-multi="true" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="2">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Newspaper tube</h4>
+              <p class="wp-detail">Tube under the box for papers and flyers.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="addons" data-label="Newspaper tube" data-multi="true" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="3">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Locking insert</h4>
+              <p class="wp-detail">Locking insert that fits inside the box.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="addons" data-label="Locking insert" data-multi="true" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="4">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Metal base plate</h4>
+              <p class="wp-detail">Metal plate at the foot of the post.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="addons" data-label="Metal base plate" data-multi="true" aria-pressed="false">Select this one</button>
+            </div>
+            <div class="wheel-info card-x" data-index="5">
+              <p class="wp-kicker">Now at the front</p>
+              <h4 class="wp-name">Mulch ring at the base</h4>
+              <p class="wp-detail">Mulch ring set neatly around the base.</p>
+              <span class="opt-tag">Store-bought — you buy it, or I grab it at store price</span>
+              <button type="button" class="btn btn-primary pick-btn" data-group="addons" data-label="Mulch ring at the base" data-multi="true" aria-pressed="false">Select this one</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="store-footnote">Example products from Lowe's and Home Depot — store prices checked Nov 2026 and they change; you pay the store's price. Where a wheel shows a photo, it's the real store item or a real install; options without a photo are listed by name. Each wheel turns only when you move it: drag sideways or use the arrows to bring an item to the front, then tap the front item to pick it.</p>
+
+      <div class="picks-bar">
+        <div>
+          <p class="picks-label">Your picks</p>
+          <p class="picks-text" id="picksText">Your picks: No picks yet — tap a post and a mailbox to start.</p>
+          <p class="picks-note">We'll reply with one fixed install price in writing, before we schedule. Product prices are the store's — you pay store price for the gear, and the install is the only charge from us.</p>
+          <p class="picks-estimate" id="picksEstimate">Products at store prices: ≈ $0.00</p>
+          <p class="picks-install">Install is quoted in writing after a photo of your current mailbox — no surprises.</p>
+        </div>
+        <a class="btn btn-primary" id="picksSms" href="sms:+14016966857?&amp;body=Hi%20NE%20Post%20%26%20Polish%20%E2%80%94%20here%20are%20my%20Build%20Yours%20picks%3A%20" style="width:auto">Text these picks — 401-696-6857</a>
+      </div>
+
+      <div class="build-foot">
+        <p class="haul">Old unit hauled away on every install.</p>
+        <p class="closing">Don't see your combination? Text a photo of what you've got — if it stands at a curb, we'll price it.</p>
+      </div>
+        </div></div>
+      </div>
+      <div class="mode-panel" id="modepanel-landlord" role="tabpanel" aria-labelledby="modetab-landlord" hidden>
+<div class="calc card-x" id="llCalc">
+          <h3>Multi-unit price calculator</h3>
+          <p class="calc-sub">Estimate from the published price table — volume savings applied automatically.</p>
+          <div class="calc-controls">
+            <label>Build type
+              <select id="calcType"><option value="standard">Standard</option><option value="corbel">Corbel</option></select>
+            </label>
+            <label>Unit size
+              <select id="calcSize"><option value="duplex">Duplex — 2 boxes</option><option value="triplex">Triplex — 3 boxes</option><option value="quad">Quad — 4 boxes</option></select>
+            </label>
+            <label>Buildings
+              <span class="qty-stepper"><button type="button" id="calcQtyMinus" aria-label="One fewer building">−</button><input id="calcQty" type="number" min="1" max="10" step="1" value="1" inputmode="numeric" aria-label="Number of buildings" /><button type="button" id="calcQtyPlus" aria-label="One more building">+</button></span>
+            </label>
+          </div>
+          <dl class="calc-out">
+            <div><dt>Per building</dt><dd id="calcPer">$449</dd></div>
+            <div><dt>Subtotal</dt><dd id="calcSub">$449</dd></div>
+            <div id="calcSaveRow" hidden><dt>Volume savings</dt><dd id="calcSave">−$0</dd></div>
+            <div class="calc-total-row"><dt>Total</dt><dd id="calcTotal">$449</dd></div>
+          </dl>
+          <p class="calc-note">Estimate from the published price table. 5+ boxes at one property? Ask for a quote — text 401-696-6857.</p>
+          <a class="btn btn-primary" id="calcSms" href="sms:+14016966857">Text this estimate — 401-696-6857</a>
+      </div>
+      <div class="mode-panel" id="modepanel-store" role="tabpanel" aria-labelledby="modetab-store" hidden>
+        <p class="store-intro">Pick your post, your mailbox, your numbers and add-ons from the store — the fun part is yours. Already bought it? We install it. Haven't bought it yet? Steven grabs it at exact store price, receipt in your hand, and charges the install only. Tap your picks, text them over, and we'll reply with one fixed install price in writing.</p>
+        <div id="storeWheelsSlot"></div>
       </div>
     </div>
-    <div class="contact-card">
-      <h3>How booking works</h3>
-      <ol>
-        <li>You send a photo of your current setup.</li>
-        <li>We reply with a firm, all-inclusive price.</li>
-        <li>We schedule one visit &mdash; and your Saturday stays yours.</li>
-      </ol>
-      <!-- EDIT: service area — list your towns here -->
-      <p class="fineprint"><strong>Service area &mdash; mailbox installation across:</strong><br>
-      Rhode Island: Burrillville &middot; Lincoln &middot; Greenville &middot; North Smithfield &middot; Woonsocket<br>
-      Massachusetts: Douglas &middot; Uxbridge &middot; Northbridge &middot; Bellingham<br>
-      Connecticut: Putnam &middot; Brooklyn &middot; Thompson &middot; Danielson &middot; Killingly</p>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ================= FOOTER ================= -->
-<footer class="site-footer">
-  <div class="wrap footer-grid">
-    <div>
-      <img class="footer-logo" src="images/logo.png" alt="NE Post &amp; Polish logo">
-      <!-- EDIT: footer tagline -->
-      <p class="tagline"><em>We don&rsquo;t just replace mailboxes. We restore the front-of-home first impression.</em></p>
+  <section class="tile tile-packages" id="packages">
+    <div class="tile-in">
+<div class="sec-head">
+        <p class="kicker">Pricing</p>
+        <h2>Fixed prices. <em>No fluctuating quotes.</em></h2>
+      </div>
+      <div class="price-grid">
+        <article class="pkg card-x">
+          <h3>Standard</h3>
+          <p class="amount">$349</p>
+          <img src="assets/standard-sticker.webp" alt="Standard package: wooden post with black metal mailbox, house numbers and reflectors" loading="lazy" decoding="async" />
+          <ul>
+            <li>Quality mailbox, assembled in our shop</li>
+            <li>House numbers &amp; hardware</li>
+            <li>Reflectors</li>
+            <li>Full install, old unit hauled away</li>
+          </ul>
+        </article>
+        <article class="pkg card-x">
+          <h3>Premium</h3>
+          <p class="amount">$470</p>
+          <img src="assets/premium-sticker.webp" alt="Premium package: custom-painted posts with decorative caps, solar lights and hangers" loading="lazy" decoding="async" />
+          <ul>
+            <li>Custom paint or stain, your colors</li>
+            <li>Mailbox style &amp; color of your choice</li>
+            <li>Premium numbers &amp; hardware</li>
+            <li>Premium 4–6″ metal base, hanger &amp; solar light fixtures</li>
+          </ul>
+        </article>
+      </div>
+      <p class="under-line">Every install is USPS-compliant. Mailbox specialists, not handymen — and you don't pay until it's standing straight.</p>
+      <p class="guardrail">Ready builds in Available Now sometimes price below these — those are specific finished units. When they're gone, these are the prices.</p>
+      <div class="hero-ctas cta-repeat">
+        <a class="btn btn-primary" href="tel:+14016966857">Call (401) 696-6857</a>
+        <a class="btn btn-primary" href="sms:+14016966857">Text a photo</a>
+        <a class="btn btn-secondary" href="#configurator">Get My Price</a>
+      </div>
     </div>
-    <nav class="footer-nav">
-      <a href="#services">Services</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#multiunit">Landlords</a>
-      <a href="#volume">Volume</a>
-      <a href="#work">Work</a>
-      <a href="#contact">Book</a>
-    </nav>
+  </section>
+
+  <section class="tile tile-avail" id="available">
+<div class="avail-panel-dark">
+<div class="sec-head">
+        <p class="kicker">In the shop today</p>
+        <h2>Available now. Built, standing, <em>ready to install.</em></h2>
+        <p>These are specific finished builds in the shop today. When one sells, it comes off this page. Standard and Premium below are the made-to-order prices.</p>
+      </div>
+      <div class="avail-grid">
+
+        <article class="card">
+          <div class="card-media">
+            <figure>
+              <img src="assets/avail-corbel.webp" alt="Illustration of three premium corbel mailbox posts in black, burgundy, and white with solar lights and hanging flower baskets" loading="lazy" decoding="async" />
+              <span class="badge flash">Flash</span>
+            </figure>
+          </div>
+          <div class="card-body">
+            <h3>Premium corbel posts — Black, Burgundy, White</h3>
+            <p class="price">$349 <span class="per">installed,</span> <span class="was">was $470</span></p>
+            <p class="spec">Solar light, flower hanger, mailbox and numbers included. Three built and ready — pick your color.</p>
+            <a class="btn btn-primary" href="sms:+14016966857">Text a photo to claim — 401-696-6857</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <figure>
+              <img src="assets/avail-metal.webp" alt="Illustration of a black steel mailbox with a red flag on a black metal double post with scroll detail" loading="lazy" decoding="async" />
+              <span class="badge">More in stock</span>
+            </figure>
+          </div>
+          <div class="card-body">
+            <h3>Black metal scroll-post mailbox</h3>
+            <p class="price">$200 <span class="per">installed</span></p>
+            <p class="spec">Black steel mailbox on a black metal double post with scroll detail. Mailbox and house numbers included.</p>
+            <a class="btn btn-primary" href="sms:+14016966857">Text a photo to claim — 401-696-6857</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <figure>
+              <img src="assets/avail-adoorn.webp" alt="Illustration of a teal Adoorn post-mount mailbox on a black square metal post" loading="lazy" decoding="async" />
+              <span class="badge">One only</span>
+            </figure>
+          </div>
+          <div class="card-body">
+            <h3>Adoorn teal post-mount</h3>
+            <p class="price">$349 <span class="per">installed</span></p>
+            <p class="spec">Teal Adoorn box on a black square metal post. Weather-resistant hardware fitted. One only — when it's gone, it's gone.</p>
+            <a class="btn btn-primary" href="sms:+14016966857">Text a photo to claim — 401-696-6857</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <figure>
+              <img src="assets/avail-mustang.webp" alt="Illustration of the Mustang garage build — a premium stained-wood mailbox post with copper cap, straps, and base" loading="lazy" decoding="async" />
+              <span class="badge">One only</span>
+            </figure>
+          </div>
+          <div class="card-body">
+            <h3>Mustang garage build</h3>
+            <p class="price">$899 <span class="per">installed</span></p>
+            <p class="spec">One-off shop build, ready now. $699 if you pick it up yourself. One only.</p>
+            <a class="btn btn-primary" href="sms:+14016966857">Text a photo to claim — 401-696-6857</a>
+          </div>
+        </article>
+
+      </div>
+      <p class="hold-line">Claims hold a build for 24 hours.</p>
+        </div>
+  </section>
+
+  <section class="tile tile-segments" id="segments">
+    <div class="seg-grid">
+      <article class="ll card-x seg-card">
+<div class="sec-head">
+        <p class="kicker">Landlords &amp; property managers</p>
+        <h2>One post. <em>Every tenant's mail.</em></h2>
+        <p>One sturdy post carrying 2–4 boxes. Code-compliant, plow-tough, and one call when anything needs fixing.</p>
+      </div>
+          <p class="range">Standard $449–$849 · Corbel $549–$899</p>
+          <p class="ll-foot" style="text-align:left;margin:10px 0 14px">Every install is USPS-compliant. One post, one visit, one call. Need five or more boxes? Ask for a quote.</p>
+          <a class="btn btn-primary" href="#configurator" data-mode-link="landlord">Multi-unit price calculator</a>
+        </article>
+      <div class="seg-card seg-store">
+          <p style="margin:0"><a class="btn btn-primary" href="#configurator" data-mode-link="store">Build yours</a></p>
+        </div>
+    </div>
+  </section>
+
+  <section class="tile tile-plan" id="plan">
+    <div class="tile-in">
+<div class="sec-head">
+        <p class="kicker">How it works</p>
+        <h2>Easy as <em>one, two, three.</em></h2>
+      </div>
+      <div class="steps">
+        <article class="step card-x">
+          <div class="num">1</div>
+          <h3>Text a photo</h3>
+          <p>Text a photo of your current mailbox to 401-696-6857. Two minutes, right from your phone — no estimator visit.</p>
+        </article>
+        <article class="step card-x">
+          <div class="num">2</div>
+          <h3>Confirm your fixed price</h3>
+          <p>We reply by text with one fixed price and an install day, in writing, before any work starts. That's the price you pay.</p>
+        </article>
+        <article class="step card-x">
+          <div class="num">3</div>
+          <h3>Installed to USPS spec</h3>
+          <p>Set to USPS height and setback in one visit, old unit hauled away, photo of the finished install sent to you. Your Saturday stays yours.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tile tile-guide" id="guide">
+    <div class="tile-in">
+      <div class="sec-head">
+        <p class="kicker">What we do</p>
+        <h2>One specialty: <em>mailbox installation.</em> Three ways we fix it.</h2>
+      </div>
+      <div class="trio">
+        <article class="svc card-x">
+          <h3>Replace</h3>
+          <p>Full removal and replacement of broken, rusted, outdated, or damaged mailboxes. Old unit hauled away, new one set plumb.</p>
+          <p class="need"><strong>You need this if</strong> your post is leaning, rotted, or gone.</p>
+        </article>
+        <article class="svc card-x">
+          <h3>Recover</h3>
+          <p>Storm or vehicle damage? Priority re-set, done right and USPS-compliant, so your mail never misses a day.</p>
+          <p class="need"><strong>You need this if</strong> a plow or a storm took yours out.</p>
+        </article>
+        <article class="svc card-x">
+          <h3>Install-Only &amp; Custom</h3>
+          <p><strong style="color:var(--ink)">Store-bought post and box? We install those too.</strong> Bought a post, a box, or a full kit in a store or online? We set it right — plumb, level, USPS-compliant, old unit hauled away. Haven't bought it yet? He'll grab the right one — you pay store price, he charges the install.</p>
+          <p class="need"><strong>You need this if</strong> the hardware is already sitting in your garage, or your curb needs a custom one-off build, too — quoted from a photo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. RECENT WORK -->
+  <section class="tile tile-work" id="work">
+    <div class="tile-in">
+      <div class="sec-head">
+        <p class="kicker">Recent work</p>
+        <h2>Built by hand. <em>Set to last.</em></h2>
+      </div>
+      <div class="work-strip" aria-label="Recent work — swipe sideways">
+      <article class="work-card card-x">
+        <div class="photo-frame"><img src="assets/post-wood-crossarm.webp" alt="Finished wood crossarm mailbox post installed for Mike Pereira" loading="lazy" decoding="async" /></div>
+        <h3>Wood crossarm install — Mike Pereira</h3>
+        <p>Quoted from a photo, installed promptly, and the old unit hauled away — the job behind the 5-star Google review at the top of this page.</p>
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+      </article>
+      <article class="work-card card-x">
+        <div class="ba-grid">
+          <figure>
+            <div class="photo-frame"><img src="assets/pereira-before.webp" alt="Before: the Pereiras' rusted mailbox on its failing old post" loading="lazy" decoding="async" /></div>
+            <span class="badge">Before</span>
+          </figure>
+          <figure>
+            <div class="photo-frame"><img src="assets/pereira-after.webp" alt="After: new black mailbox on a new wood crossarm post at the same curb" loading="lazy" decoding="async" /></div>
+            <span class="badge">After</span>
+          </figure>
+        </div>
+        <h3>The Pereira job — before &amp; after</h3>
+        <p>The old box was rusted out on a post that was giving up. New post, new box, set to USPS spec at the same curb — this is the install behind the 5-star review.</p>
+        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
+      </article>
+      </div>
+    </div>
+      <div class="area-strip">
+        <p><strong>Service area — mailbox installation across:</strong></p>
+        <p><strong>Rhode Island:</strong> Burrillville · Lincoln · Greenville · North Smithfield · Woonsocket</p>
+        <p><strong>Massachusetts:</strong> Douglas · Uxbridge · Northbridge · Bellingham</p>
+        <p><strong>Connecticut:</strong> Putnam · Brooklyn · Thompson · Danielson · Killingly</p>
+      </div>
+  </section>
+
+  <!-- 8. GET A QUOTE -->
+  <section class="tile tile-quote" id="quote">
+    <div class="tile-in">
+      <div class="sec-head">
+        <p class="kicker">Get a quote</p>
+        <h2>A firm price, <em>before we visit.</em></h2>
+        <p>Text a photo of your current mailbox and tell us what you need. We'll reply with an all-inclusive price — no estimator visit, no pressure.</p>
+      </div>
+      <p class="fastest">Fastest way: text a photo of your mailbox to <a href="sms:+14016966857">401-696-6857</a></p>
+      <div class="quote-grid">
+        <div class="card-x quote-cta">
+          <h3 style="font-size:1.3rem;margin-bottom:8px">Text a photo — get a firm price</h3>
+          <p style="margin:0 0 16px;color:var(--muted)">A photo of your current mailbox gets you a firm, all-inclusive price fastest. Prefer to talk it through? Call instead — we answer 24/7.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="sms:+14016966857">Text a photo — 401-696-6857</a>
+            <a class="btn btn-secondary" href="tel:+14016966857">Call (401) 696-6857</a>
+          </div>
+          <p style="margin:16px 0 0;color:var(--muted)">Email works too: <a href="mailto:Nepostandpolish@gmail.com">Nepostandpolish@gmail.com</a></p>
+        </div>
+        <ol class="mini-steps">
+          <li class="card-x"><span class="n">1</span><div><strong>You send the details and a photo.</strong><p>Two minutes, right from your phone.</p></div></li>
+          <li class="card-x"><span class="n">2</span><div><strong>We reply with a firm, all-inclusive price.</strong><p>Fixed price before we schedule — no fluctuating quotes.</p></div></li>
+          <li class="card-x"><span class="n">3</span><div><strong>Pick a day — done in one visit.</strong><p>Installed within 3 days of booking, and you don't pay until it's standing straight.</p></div></li>
+        </ol>
+      </div>
+      <div class="card-x quote-form-card">
+        <h3>Prefer a form? Request your quote here.</h3>
+        <p class="qf-sub">Fill it in and attach a photo of your current mailbox if you have one — requests go straight to our inbox, and we reply with a firm price.</p>
+        <form class="quote-form" action="https://formsubmit.co/0b0eb6f525b3ac95c3cdff1d99443f09" method="POST" enctype="multipart/form-data">
+          <!-- EDIT: quote form — requests go to Nepostandpolish@gmail.com through FormSubmit. The code in action= above is the private FormSubmit endpoint (keeps the email hidden from bots) — don't change it; ask Phoenix to reroute the address. -->
+          <input type="hidden" name="_subject" value="New quote request &mdash; NE Post &amp; Polish">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="true">
+          <input type="text" name="_honey" style="display:none">
+          <input type="hidden" name="_next" value="https://postandpolish.org/thanks.html">
+          <div class="field-row">
+            <div class="field">
+              <label for="q-name">Name *</label>
+              <input id="q-name" type="text" name="Name" required>
+            </div>
+            <div class="field">
+              <label for="q-phone">Phone *</label>
+              <input id="q-phone" type="tel" name="Phone" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="q-town">Town *</label>
+            <input id="q-town" type="text" name="Town" placeholder="e.g. Burrillville" required>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="q-service">What do you need?</label>
+              <select id="q-service" name="Service">
+                <option>Full replacement</option>
+                <option>Refresh the look</option>
+                <option>Storm or plow damage</option>
+                <option>Not sure</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="q-package">Package</label>
+              <select id="q-package" name="Package">
+                <option>Not sure yet</option>
+                <option>Standard &mdash; $349</option>
+                <option>Premium &mdash; $470</option>
+                <option>Standard Multi-Unit &mdash; Duplex $449</option>
+                <option>Standard Multi-Unit &mdash; Triplex $649</option>
+                <option>Standard Multi-Unit &mdash; Quad $849</option>
+                <option>Corbel Multi-Unit &mdash; Duplex $549</option>
+                <option>Corbel Multi-Unit &mdash; Triplex $749</option>
+                <option>Corbel Multi-Unit &mdash; Quad $899</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="q-photo">Photo of your current mailbox</label>
+            <input id="q-photo" type="file" name="Photo" accept="image/*">
+          </div>
+          <div class="field">
+            <label for="q-notes">Anything we should know?</label>
+            <textarea id="q-notes" name="Details" placeholder="Leaning, rotted, HOA rules, gate code&hellip;"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Request my quote</button>
+          <p class="fineprint">We reply fast &mdash; usually same day.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="tile tile-depth" id="more">
+    <div class="tile-in">
+      <div class="sec-head">
+        <p class="kicker">Discounts</p>
+        <h2>Discounts</h2>
+      </div>
+<div class="discount-band card-x">
+        <div class="disc">
+          <div class="big">10% off</div>
+          <p><strong>2–4 installs in one visit</strong><br />Every install booked in the same visit, discount on each post.</p>
+        </div>
+        <div class="disc">
+          <div class="big">15% off</div>
+          <p><strong>Builder rate — 5+ installs</strong><br />Whole developments &amp; rental rows, multi-building jobs, one visit.</p>
+        </div>
+        <div class="disc">
+          <div class="big">5% off</div>
+          <p><strong>Military &amp; first responders</strong><br />Active duty, veterans &amp; first responders — every install, every time. Just mention it when you book.</p>
+        </div>
+      </div>
+      <p class="disc-note">Volume discount applies per install when booked together in one visit. Discounts don't combine — you get whichever saves you more. Every install USPS-compliant — and you don't pay until it's standing straight.</p>
+      <div class="sec-head" style="margin-top:32px">
+        <p class="kicker">Landlords &amp; property managers</p>
+        <h2>One post. <em>Every tenant's mail.</em></h2>
+        <p>Multi-unit pricing — Standard $449–$849, Corbel $549–$899 — lives in one place: the calculator in Build Yours. <a href="#configurator" data-mode-link="landlord">Open the landlord calculator</a>.</p>
+      </div>
+<div class="sec-head">
+        <p class="kicker">Two voices. Zero sales pitch.</p>
+        <h2>Ask <em>Post &amp; Polish.</em></h2>
+        <p><strong>Post</strong> is the builder — plain-spoken, fixed prices, no hassle. <strong>Polish</strong> is the craftsman — the fancy words behind why it's done right.</p>
+      </div>
+      <div class="voices">
+        <article class="voice post">
+          <h3>Post — the builder</h3>
+          <p>Plain-spoken. Fixed prices, no hassle, done in one visit. If your post is leaning, rotted, or gone, he'll tell you straight what it takes to set it right.</p>
+        </article>
+        <article class="voice polish">
+          <h3>Polish — the craftsman</h3>
+          <p>The detail behind the build — true lumber, proper set, USPS height and reach, finishes that hold up to a New England winter.</p>
+        </article>
+      </div>
+      <div class="hero-ctas" style="margin-bottom:24px">
+        <a class="btn btn-secondary" href="ask.html">Hear Post &amp; Polish answer your questions</a>
+      </div>
+      <div class="faq">
+        <article class="qa card-x">
+          <h3><button type="button" class="qa-toggle" aria-expanded="true" aria-controls="qa-panel-1" id="qa-btn-1">Do I need to be home?</button></h3>
+          <div class="qa-panel" id="qa-panel-1" role="region" aria-labelledby="qa-btn-1"><p>No. We confirm the details by phone, do the work, and haul the old unit away.</p></div>
+        </article>
+        <article class="qa card-x">
+          <h3><button type="button" class="qa-toggle" aria-expanded="false" aria-controls="qa-panel-2" id="qa-btn-2">How long does it take?</button></h3>
+          <div class="qa-panel" id="qa-panel-2" role="region" aria-labelledby="qa-btn-2" hidden><p>Most installs are finished in a single visit.</p></div>
+        </article>
+        <article class="qa card-x">
+          <h3><button type="button" class="qa-toggle" aria-expanded="false" aria-controls="qa-panel-3" id="qa-btn-3">Is it USPS-compliant?</button></h3>
+          <div class="qa-panel" id="qa-panel-3" role="region" aria-labelledby="qa-btn-3" hidden><p>Every install, every time.</p></div>
+        </article>
+        <article class="qa card-x">
+          <h3><button type="button" class="qa-toggle" aria-expanded="false" aria-controls="qa-panel-4" id="qa-btn-4">What areas do you cover?</button></h3>
+          <div class="qa-panel" id="qa-panel-4" role="region" aria-labelledby="qa-btn-4" hidden><p>Northern Rhode Island, nearby Massachusetts, and northeastern Connecticut. Full town list in the footer.</p></div>
+        </article>
+        <article class="qa card-x">
+          <h3><button type="button" class="qa-toggle" aria-expanded="false" aria-controls="qa-panel-5" id="qa-btn-5">What does the fixed price include?</button></h3>
+          <div class="qa-panel" id="qa-panel-5" role="region" aria-labelledby="qa-btn-5" hidden><p>Standard $349 and Premium $470 are installed prices: the mailbox, post, house numbers, hardware, the full install, and the old unit hauled away. The price we confirm in writing before we start is the price you pay — and you don't pay until it's standing straight.</p></div>
+        </article>
+        <article class="qa card-x">
+          <h3><button type="button" class="qa-toggle" aria-expanded="false" aria-controls="qa-panel-6" id="qa-btn-6">A plow or a car hit my mailbox — what do I do?</button></h3>
+          <div class="qa-panel" id="qa-panel-6" role="region" aria-labelledby="qa-btn-6" hidden><p>Text a photo of the damage and your address to 401-696-6857. We triage it the same day, and if the permanent fix needs a few days, a temporary mailbox goes in first at no extra charge so your mail never stops. Nothing is billed until your mailbox is standing straight.</p></div>
+        </article>
+        <article class="qa card-x">
+          <h3><button type="button" class="qa-toggle" aria-expanded="false" aria-controls="qa-panel-7" id="qa-btn-7">Do you install in winter? What about digging?</button></h3>
+          <div class="qa-panel" id="qa-panel-7" role="region" aria-labelledby="qa-btn-7" hidden><p>Yes — installs run through winter. When a job needs powered digging, we call Dig Safe (811) at least 72 hours ahead, as Rhode Island law requires. A straight same-hole swap with no digging doesn't need the ticket.</p></div>
+        </article>
+      </div>
+      <div class="hero-ctas cta-repeat">
+        <a class="btn btn-primary" href="tel:+14016966857">Call (401) 696-6857</a>
+        <a class="btn btn-primary" href="sms:+14016966857">Text a photo</a>
+        <a class="btn btn-secondary" href="#configurator">Get My Price</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR PARTNERS band — quiet, low on the page, points to the partners page -->
+  <section class="tile tile-partners" id="partners-band">
+    <div class="pb-text">
+      <p class="kicker">For partners</p>
+      <h2>Your customers hit mailbox problems. <em>We close them.</em></h2>
+      <p>Plow &amp; property services, insurance agents, mortgage lenders, real estate agents, and sealcoating &amp; paving crews — there's a page for how we work with you.</p>
+    </div>
+    <a class="btn btn-secondary" href="#partners">For partners</a>
+  </section>
+
   </div>
-  <div class="wrap footer-bottom">
-    <!-- EDIT: footer contact line -->
-    <p>&copy; 2026 NE Post &amp; Polish &nbsp;&middot;&nbsp; (401) 696-6857 &nbsp;&middot;&nbsp; Nepostandpolish@gmail.com</p>
+</main>
+
+<!-- PARTNERS PAGE — structured by the five packet inserts (A–E) -->
+<div class="partners-page" id="partners" hidden>
+  <a class="back-link" href="#top">&larr; Back to the homepage</a>
+  <p class="kicker">For partners</p>
+  <h1 id="partnersTitle">You meet the mailbox problem first. <em>We close it.</em></h1>
+  <p class="partners-intro">NE Post &amp; Polish works with the people who run into a broken, leaning, or missing mailbox before we do. One point of contact — Steven, who answers his own phone — USPS-compliant work on every job, and the same fixed published prices for every customer you send us. Find your line of work below.</p>
+
+  <div class="partner-grid">
+    <article class="partner-card card-x">
+      <p class="kicker">Plow &amp; property services</p>
+      <h3>Your route hits a mailbox. We take the fix off your plate.</h3>
+      <p>When your plow hits a mailbox, you owe the fix — and on a town route, the town can hold your pay until it is addressed. Text a photo and the address to <a href="sms:+14016966857">401-696-6857</a>. We confirm the job the same day, contact the homeowner, and handle it start to finish.</p>
+      <p>If the permanent fix needs a few days, a temporary mailbox goes in first so mail delivery does not stop, at no extra charge. You get <strong>before-and-after photos for every address — the packet a town needs to release held pay</strong> — and one invoice per storm, not a bill per box. No retainer, no minimum, no exclusivity — and no address is billed until it is standing straight.</p>
+    </article>
+
+    <article class="partner-card card-x">
+      <p class="kicker">Insurance agents</p>
+      <h3>Mailbox hit? One call, fixed price, paperwork for the claim file.</h3>
+      <p>When a car or a plow takes out a mailbox, the homeowner needs two things fast: a working mailbox, and paperwork that fits the claim file. That's the job we run. Every insurance job includes, at no extra line item:</p>
+      <ul class="ticks">
+        <li>Before photos at the damaged address</li>
+        <li>An itemized invoice and the scope in writing — built to drop into a claim file as-is</li>
+        <li>A temporary mailbox in service when the permanent fix needs time, so mail delivery does not stop</li>
+        <li>After photos after the install, to close the claim file</li>
+      </ul>
+      <p>The claim stays in the property owner's name, filed with the at-fault driver's insurer. Our packet supports the file — we do not file the claim, and we make no promises about coverage. Proof, live right now: a three-mailbox stand on Tarkiln Road, destroyed by a vehicle, handled as an insurance job at a fixed price of $649 in writing, with a full photo packet for the file.</p>
+    </article>
+
+    <article class="partner-card card-x">
+      <p class="kicker">Mortgage lenders &amp; real estate agents</p>
+      <h3>The first thing your buyers see at the curb.</h3>
+      <p>Your buyers hit the same thing in the first week after closing — the mailbox is leaning, hit, rotted, or missing its numbers, and it's the curb-facing handshake of the house they just bought. We're the name for that call.</p>
+      <p>Mailbox posts are all we do, at two fixed published prices — <strong>$349 Standard installed, $470 Premium</strong>. Shop-assembled and in stock, so a new homeowner can usually be scheduled the same week they call. Keep our name on file for the buyer who asks — when they call, they reach Steven directly: no call center, no quote form, a local guy who answers his own phone.</p>
+    </article>
+
+    <article class="partner-card card-x">
+      <p class="kicker">Sealcoating &amp; paving crews</p>
+      <h3>A straight referral swap.</h3>
+      <p>You work at the end of every driveway, right where the mailbox post stands. When a post is leaning, hit, or rotted, your customer asks who fixes that. Every install we do ends the same way from the other side: standing at a finished mailbox, the homeowner asks who we'd trust for sealcoating, cracks, and paving. We don't do driveway work. You don't do mailboxes.</p>
+      <p>The swap: you hand our name to your customers who need a mailbox post, we hand yours to ours who need driveway work. <strong>No fees, no percentages, no paperwork</strong> — just the right name at the right moment. Cards both ways: drop yours with us, take ours with you.</p>
+    </article>
+  </div>
+
+  <article class="partner-card card-x partner-wide">
+    <div class="pw-text">
+      <p class="kicker">Landlords &amp; property managers</p>
+      <h3>One post. Every tenant's mail.</h3>
+      <p>Multi-unit posts, per-building pricing, and the landlord calculator live in one place on our homepage — we keep them there rather than print a second list here.</p>
+    </div>
+    <a class="btn btn-primary" href="#segments">See landlord pricing &amp; the calculator</a>
+  </article>
+
+  <div class="partners-cta">
+    <h2>One call. <em>Steven answers.</em></h2>
+    <p>Call or text Steven direct — no call center, no quote form. Email works too: <a href="mailto:Nepostandpolish@gmail.com">Nepostandpolish@gmail.com</a></p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="tel:+14016966857">Call (401) 696-6857</a>
+      <a class="btn btn-primary" href="sms:+14016966857">Text 401-696-6857</a>
+      <a class="btn btn-secondary" href="mailto:Nepostandpolish@gmail.com" style="color:#F2F0E6;border-color:#F2F0E6">Email us</a>
+    </div>
+  </div>
+</div>
+
+<!-- 10. FOOTER -->
+<footer>
+  <div class="wrap">
+    <h2>What does your <em style="color:var(--copper-bright)">curb need?</em></h2>
+    <p>Send a photo of your mailbox and we'll quote it. No estimator visit, no pressure.</p>
+    <p style="margin:14px 0 30px">
+      <a class="btn btn-primary" href="tel:+14016966857" style="margin-right:10px">Call (401) 696-6857</a>
+      <a href="mailto:Nepostandpolish@gmail.com" style="font-weight:700">Nepostandpolish@gmail.com</a>
+    </p>
+    <div class="foot-grid">
+      <div class="towns">
+        <p><strong>Service area — mailbox installation across:</strong></p>
+        <p><strong>Rhode Island:</strong> Burrillville · Lincoln · Greenville · North Smithfield · Woonsocket</p>
+        <p><strong>Massachusetts:</strong> Douglas · Uxbridge · Northbridge · Bellingham</p>
+        <p><strong>Connecticut:</strong> Putnam · Brooklyn · Thompson · Danielson · Killingly</p>
+        <p style="margin-top:14px">Mailbox specialists — RI · MA · CT</p>
+      </div>
+      <div class="foot-meta">
+        <p><strong style="color:#fff">Business:</strong> NE Post &amp; Polish</p>
+        <p><strong style="color:#fff">Hours:</strong> Open 24/7 — call or text anytime</p>
+        <p><strong style="color:#fff">Phone:</strong> +1-401-696-6857</p>
+        <p><strong style="color:#fff">Price Range:</strong> $200 - $899</p>
+      </div>
+      <div class="foot-meta">
+        <p><strong style="color:#fff">What we do:</strong></p>
+        <p>Mailbox installation, replacement, and storm-recovery installs. Fixed prices, USPS-compliant, old unit hauled away.</p>
+        <p>We don't do gutters, fences, or odd jobs. We do mailboxes.</p>
+      </div>
+    </div>
   </div>
 </footer>
 
-<!-- ================= FLOATING ASK BUTTON ================= -->
-<!-- EDIT: floating ask button — links to the Post & Polish voiced Q&A page -->
-<a class="ask-fab" href="ask.html" aria-label="Ask Post and Polish">?</a>
-
-<!-- ================= STICKY MOBILE CALL BAR ================= -->
-<div class="sticky-cta">
-  <a class="call" href="tel:+14016966857">Call now</a>
-  <a class="quote-link" href="#quote">Get a quote</a>
+<div class="callbar" id="callbar">
+  <a class="btn btn-primary" href="tel:+14016966857">Call 401-696-6857</a>
+  <a class="btn btn-secondary" href="sms:+14016966857" style="width:auto;flex:1">Text a photo</a>
 </div>
 
-<!-- EDIT: mobile menu behavior — no need to touch this -->
 <script>
-(function () {
-  var burger = document.querySelector('.nav-burger');
-  var nav = document.querySelector('.main-nav');
-  if (!burger || !nav) return;
-  burger.addEventListener('click', function () {
-    var open = nav.classList.toggle('nav-open');
-    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  var picksText = document.getElementById('picksText');
+  var picksSms = document.getElementById('picksSms');
+  var picksEstimate = document.getElementById('picksEstimate');
+  var PRICE_FALLBACK = { 'Hemingway': 243.47, 'Cambridge': 42.98, 'Bellevue': 94.98, 'Carlton': 59.98, 'TriBolt': 139, 'Oasis': 139, 'Garrison': 84.99, 'Marshall': 86.20, 'Parsons': 49.98, 'Sequoia': 104.52, 'Cedar Deluxe': 51.49 };
+  function pickPrice(btn){
+    var label = btn.getAttribute('data-label') || '';
+    if(label.indexOf('Already bought') !== -1){ return { known: true, price: 0 }; }
+    var info = btn.closest('.wheel-info');
+    if(!info){ return { known: false, price: 0 }; }
+    var ex = info.querySelector('.opt-example');
+    if(!ex){ return { known: false, price: 0 }; }
+    var txt = ex.textContent || '';
+    var m = txt.match(/\$([\d,]+(?:\.\d{1,2})?)/);
+    if(m){ return { known: true, price: parseFloat(m[1].replace(/,/g, '')) }; }
+    for(var k in PRICE_FALLBACK){ if(txt.indexOf(k) !== -1){ return { known: true, price: PRICE_FALLBACK[k] }; } }
+    return { known: false, price: 0 };
+  }
+  function fmtMoney(n){ return '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function fmtMoneyShort(n){ return '$' + n.toLocaleString('en-US', { minimumFractionDigits: (Math.round(n * 100) % 100 === 0 ? 0 : 2), maximumFractionDigits: 2 }); }
+  function updatePicks(){
+    var labels = [];
+    var total = 0; var hasUnknown = false;
+    document.querySelectorAll('.pick-btn[aria-pressed="true"]').forEach(function(el){
+      labels.push(el.getAttribute('data-label'));
+      var pr = pickPrice(el);
+      if(pr.known){ total += pr.price; } else { hasUnknown = true; }
+    });
+    if(labels.length === 0){
+      picksText.textContent = 'Your picks: No picks yet \u2014 tap a post and a mailbox to start.';
+    } else {
+      picksText.textContent = 'Your picks: ' + labels.join(' \u00b7 ');
+    }
+    var estLine = 'Products at store prices: \u2248 ' + fmtMoney(total) + (hasUnknown ? ' + items priced in store' : '');
+    if(picksEstimate){ picksEstimate.textContent = estLine; }
+    var body = 'Hi NE Post & Polish \u2014 here are my Build Yours picks: ' + (labels.length ? labels.join(', ') : '(still choosing)') + '. ' + estLine + '. Install is quoted in writing after a photo of my current mailbox \u2014 please send me one fixed install price in writing.';
+    picksSms.setAttribute('href', 'sms:+14016966857?&body=' + encodeURIComponent(body));
+  }
+  function syncWheelPicks(wheel){
+    wheel.querySelectorAll('.wheel-info').forEach(function(info){
+      var btn = info.querySelector('.pick-btn');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var slot = wheel.querySelector('.wheel-slot[data-index="' + info.getAttribute('data-index') + '"]');
+      if(slot){ slot.classList.toggle('is-picked', pressed); }
+      var multi = btn.getAttribute('data-multi') === 'true';
+      btn.textContent = pressed ? (multi ? '\u2713 Picked \u2014 tap to remove' : '\u2713 Your pick') : (multi ? 'Add this pick' : 'Select this one');
+    });
+  }
+  function togglePick(btn){
+    var wheel = btn.closest('.wheel');
+    var multi = btn.getAttribute('data-multi') === 'true';
+    var pressed = btn.getAttribute('aria-pressed') === 'true';
+    if(multi){
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    } else {
+      if(pressed){ return; }
+      wheel.querySelectorAll('.pick-btn').forEach(function(other){ other.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+    }
+    syncWheelPicks(wheel);
+    updatePicks();
+  }
+  document.querySelectorAll('.pick-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){ togglePick(btn); });
   });
-  nav.querySelectorAll('a').forEach(function (a) {
-    a.addEventListener('click', function () {
-      nav.classList.remove('nav-open');
-      burger.setAttribute('aria-expanded', 'false');
+
+  /* Category revolver wheels: items do NOT spin individually \u2014 each category
+     is ONE cylinder that indexes one slot at a time. Front item is the pick. */
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var wheels = [];
+  document.querySelectorAll('.wheel').forEach(function(wheelEl){
+    var ring = wheelEl.querySelector('.wheel-ring');
+    var stage = wheelEl.querySelector('.wheel-stage');
+    var slots = Array.prototype.slice.call(wheelEl.querySelectorAll('.wheel-slot'));
+    var infos = Array.prototype.slice.call(wheelEl.querySelectorAll('.wheel-info'));
+    var dots = Array.prototype.slice.call(wheelEl.querySelectorAll('.wheel-dot'));
+    var countEl = wheelEl.querySelector('.wheel-count');
+    var n = slots.length;
+    var w = { el: wheelEl, ring: ring, stage: stage, slots: slots, infos: infos, dots: dots, countEl: countEl,
+              n: n, step: 360 / n, index: 0, rot: 0, radius: 160, dragging: false, visible: false, pauseUntil: 0 };
+    wheels.push(w);
+    function layout(){
+      var sw = slots[0].offsetWidth || 190;
+      w.radius = Math.max(120, Math.round((sw / 2) / Math.tan(Math.PI / n)) + 6);
+      slots.forEach(function(slot, i){
+        slot.style.transform = 'rotateY(' + (i * w.step) + 'deg) translateZ(' + w.radius + 'px)';
+      });
+    }
+    function render(anim){
+      ring.classList.toggle('anim', !!anim);
+      ring.style.transform = 'rotateX(-5deg) rotateY(' + w.rot + 'deg)';
+      var front = ((w.index % n) + n) % n;
+      slots.forEach(function(slot, i){ slot.classList.toggle('is-front', i === front); });
+      infos.forEach(function(info, i){ info.classList.toggle('is-active', i === front); });
+      dots.forEach(function(dot, i){ dot.classList.toggle('is-on', i === front); });
+      if(countEl){ countEl.textContent = (front + 1) + ' of ' + n; }
+    }
+    function nearestRot(idx){
+      var base = -idx * w.step;
+      var k = Math.round((w.rot - base) / 360);
+      return base + 360 * k;
+    }
+    w.goTo = function(idx, user){
+      w.index = ((idx % n) + n) % n;
+      w.rot = nearestRot(w.index);
+      render(true);
+      stage.classList.remove('detent'); void stage.offsetWidth; stage.classList.add('detent');
+      if(user){ w.pauseUntil = Date.now() + 9000; }
+    };
+    w.renderNow = render;
+    w.layout = layout;
+    layout(); render(false);
+    syncWheelPicks(wheelEl);
+
+    wheelEl.querySelector('.wheel-arrow.prev').addEventListener('click', function(){ w.goTo(w.index - 1, true); });
+    wheelEl.querySelector('.wheel-arrow.next').addEventListener('click', function(){ w.goTo(w.index + 1, true); });
+    dots.forEach(function(dot, i){ dot.addEventListener('click', function(){ w.goTo(i, true); }); });
+    slots.forEach(function(slot, i){
+      slot.addEventListener('click', function(){
+        if(wheelEl.getAttribute('data-dragged') === '1'){ wheelEl.setAttribute('data-dragged','0'); return; }
+        if(i === (((w.index % n) + n) % n)){
+          var info = infos[i];
+          togglePick(info.querySelector('.pick-btn'));
+          w.pauseUntil = Date.now() + 9000;
+        } else {
+          w.goTo(i, true);
+        }
+      });
+    });
+    /* Horizontal drag rotates; vertical drags still scroll the page (touch-action: pan-y). */
+    var startX = 0, startRot = 0, down = false, moved = false;
+    stage.addEventListener('pointerdown', function(e){
+      down = true; moved = false; w.dragging = true;
+      startX = e.clientX; startRot = w.rot;
+      ring.classList.remove('anim');
+    });
+    window.addEventListener('pointermove', function(e){
+      if(!down){ return; }
+      var dx = e.clientX - startX;
+      if(Math.abs(dx) > 7){ moved = true; }
+      if(moved){
+        var sw = slots[0].offsetWidth || 190;
+        w.rot = startRot + dx * (w.step / (sw * 0.85));
+        ring.style.transform = 'rotateX(-5deg) rotateY(' + w.rot + 'deg)';
+      }
+    });
+    function endDrag(){
+      if(!down){ return; }
+      down = false; w.dragging = false;
+      if(moved){
+        wheelEl.setAttribute('data-dragged','1');
+        var idx = Math.round(-w.rot / w.step);
+        w.goTo(idx, true);
+        setTimeout(function(){ wheelEl.setAttribute('data-dragged','0'); }, 350);
+      }
+    }
+    window.addEventListener('pointerup', endDrag);
+    window.addEventListener('pointercancel', endDrag);
+    wheelEl.addEventListener('keydown', function(e){
+      if(e.target.closest('a')){ return; }
+      if(e.key === 'ArrowLeft'){ e.preventDefault(); w.goTo(w.index - 1, true); }
+      if(e.key === 'ArrowRight'){ e.preventDefault(); w.goTo(w.index + 1, true); }
+    });
+    wheelEl.addEventListener('pointerenter', function(){ w.pauseUntil = Math.max(w.pauseUntil, Date.now() + 2500); });
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(entries){
+        entries.forEach(function(en){ w.visible = en.isIntersecting; });
+      }, { threshold: 0.2 }).observe(wheelEl);
+    } else { w.visible = true; }
+  });
+  /* No auto-rotation: NN/g carousel research — panels move only when the
+     user asks (arrows, dots, drag, keyboard). Auto-forwarding hides content
+     and fails users; the wheel stands still until it's touched. */
+  var resizeT = null;
+  window.addEventListener('resize', function(){
+    clearTimeout(resizeT);
+    resizeT = setTimeout(function(){ wheels.forEach(function(w){ w.layout(); w.renderNow(false); }); }, 150);
+  });
+  updatePicks();
+
+  /* Build Yours tabs — only active wheel visible, picks persist across tabs */
+  var buildTabs = Array.prototype.slice.call(document.querySelectorAll('.build-tab'));
+  var buildRows = Array.prototype.slice.call(document.querySelectorAll('.build-row'));
+  function activateTab(tab, focus){
+    buildTabs.forEach(function(t){ t.setAttribute('aria-selected', t === tab ? 'true' : 'false'); });
+    buildRows.forEach(function(r){ r.classList.toggle('is-active', r.id === tab.getAttribute('data-tabtarget')); });
+    var targetId = tab.getAttribute('data-tabtarget');
+    wheels.forEach(function(w){
+      var row = w.el.closest('.build-row');
+      if(row && row.id === targetId){ w.layout(); w.renderNow(false); w.visible = true; }
+      else if(row){ w.visible = false; }
+    });
+    if(focus){ tab.focus(); }
+  }
+  buildTabs.forEach(function(tab, idx){
+    tab.addEventListener('click', function(){ activateTab(tab, false); });
+    tab.addEventListener('keydown', function(e){
+      var next = null;
+      if(e.key === 'ArrowRight'){ next = buildTabs[(idx + 1) % buildTabs.length]; }
+      if(e.key === 'ArrowLeft'){ next = buildTabs[(idx - 1 + buildTabs.length) % buildTabs.length]; }
+      if(next){ e.preventDefault(); activateTab(next, true); }
     });
   });
-})();
-</script>
+  /* Configurator audience modes — tabs only for mutually exclusive modes (NN/g) */
+  var modeTabs = Array.prototype.slice.call(document.querySelectorAll('.mode-tab'));
+  var modePanels = Array.prototype.slice.call(document.querySelectorAll('.mode-panel'));
+  var wheelsBlock = document.getElementById('wheelsBlock');
+  var homeSlot = document.getElementById('homeWheelsSlot');
+  var storeSlot = document.getElementById('storeWheelsSlot');
+  function activateMode(tab, focus){
+    modeTabs.forEach(function(t){ t.setAttribute('aria-selected', t === tab ? 'true' : 'false'); t.setAttribute('tabindex', t === tab ? '0' : '-1'); });
+    modePanels.forEach(function(pn){ var on = pn.id === tab.getAttribute('data-modetarget'); pn.classList.toggle('is-active', on); pn.hidden = !on; });
+    if(wheelsBlock){
+      if(tab.getAttribute('data-modetarget') === 'modepanel-store' && storeSlot){ storeSlot.appendChild(wheelsBlock); }
+      if(tab.getAttribute('data-modetarget') === 'modepanel-home' && homeSlot){ homeSlot.appendChild(wheelsBlock); }
+    }
+    setTimeout(function(){ wheels.forEach(function(w){ w.layout(); w.renderNow(false); }); }, 30);
+    if(focus){ tab.focus(); }
+  }
+  modeTabs.forEach(function(tab, idx){
+    tab.addEventListener('click', function(){ activateMode(tab, false); });
+    tab.addEventListener('keydown', function(e){
+      var next = null;
+      if(e.key === 'ArrowRight'){ next = modeTabs[(idx + 1) % modeTabs.length]; }
+      if(e.key === 'ArrowLeft'){ next = modeTabs[(idx - 1 + modeTabs.length) % modeTabs.length]; }
+      if(e.key === 'Home'){ next = modeTabs[0]; }
+      if(e.key === 'End'){ next = modeTabs[modeTabs.length - 1]; }
+      if(next){ e.preventDefault(); activateMode(next, true); }
+    });
+  });
+  document.querySelectorAll('[data-mode-link]').forEach(function(link){
+    link.addEventListener('click', function(){
+      var key = link.getAttribute('data-mode-link');
+      var target = modeTabs.filter(function(t){ return t.getAttribute('data-modetarget') === 'modepanel-' + key; })[0];
+      if(target){ activateMode(target, false); }
+    });
+  });
 
+  /* Landlord calculator — Formula B */
+  var CALC_PRICES = { standard: { duplex: 449, triplex: 649, quad: 849 }, corbel: { duplex: 549, triplex: 749, quad: 899 } };
+  var CALC_TYPE_LABEL = { standard: 'Standard', corbel: 'Corbel' };
+  var CALC_SIZE_LABEL = { duplex: 'Duplex', triplex: 'Triplex', quad: 'Quad' };
+  var calcType = document.getElementById('calcType');
+  var calcSize = document.getElementById('calcSize');
+  var calcQty = document.getElementById('calcQty');
+  function updateCalc(){
+    if(!calcType || !calcSize || !calcQty){ return; }
+    var qty = parseInt(calcQty.value, 10);
+    if(isNaN(qty)){ qty = 1; }
+    qty = Math.max(1, Math.min(10, qty));
+    calcQty.value = qty;
+    var per = CALC_PRICES[calcType.value][calcSize.value];
+    var subtotal = per * qty;
+    var rate = qty >= 5 ? 0.15 : (qty >= 2 ? 0.10 : 0);
+    var savings = subtotal * rate;
+    var total = subtotal - savings;
+    document.getElementById('calcPer').textContent = fmtMoneyShort(per);
+    document.getElementById('calcSub').textContent = fmtMoneyShort(subtotal);
+    var saveRow = document.getElementById('calcSaveRow');
+    if(rate > 0){ saveRow.hidden = false; document.getElementById('calcSave').textContent = '\u2212' + fmtMoneyShort(savings) + ' (' + Math.round(rate * 100) + '% volume savings)'; }
+    else { saveRow.hidden = true; }
+    document.getElementById('calcTotal').textContent = fmtMoneyShort(total);
+    var body = 'Hi NE Post & Polish \u2014 landlord estimate: ' + CALC_TYPE_LABEL[calcType.value] + ' ' + CALC_SIZE_LABEL[calcSize.value] + ' \u00d7 ' + qty + (qty === 1 ? ' building' : ' buildings') + '. Per building ' + fmtMoneyShort(per) + ', subtotal ' + fmtMoneyShort(subtotal) + (rate > 0 ? ', volume savings \u2212' + fmtMoneyShort(savings) : ', no volume savings') + ', total ' + fmtMoneyShort(total) + ' (estimate from the published price table). Please confirm with a firm quote.';
+    document.getElementById('calcSms').setAttribute('href', 'sms:+14016966857?&body=' + encodeURIComponent(body));
+  }
+  if(calcType && calcSize && calcQty){
+    calcType.addEventListener('change', updateCalc);
+    calcSize.addEventListener('change', updateCalc);
+    calcQty.addEventListener('input', updateCalc);
+    calcQty.addEventListener('change', updateCalc);
+    document.getElementById('calcQtyMinus').addEventListener('click', function(){ calcQty.value = Math.max(1, (parseInt(calcQty.value, 10) || 1) - 1); updateCalc(); });
+    document.getElementById('calcQtyPlus').addEventListener('click', function(){ calcQty.value = Math.min(10, (parseInt(calcQty.value, 10) || 1) + 1); updateCalc(); });
+    updateCalc();
+  }
+  /* Ask accordion */
+  document.querySelectorAll('.qa-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = document.getElementById(btn.getAttribute('aria-controls'));
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      if(panel){ panel.hidden = open; }
+    });
+  });
+
+  var callbar = document.getElementById('callbar');
+  function onScroll(){ callbar.classList.toggle('show', window.scrollY > 420); }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* Partners page — a second view in this single file. #partners shows it;
+     any homepage anchor switches back home first, then scrolls. */
+  var homeMain = document.querySelector('main');
+  var partnersView = document.getElementById('partners');
+  function showPartners(){
+    if(!partnersView || !homeMain){ return; }
+    homeMain.hidden = true;
+    partnersView.hidden = false;
+    window.scrollTo(0, 0);
+    var title = document.getElementById('partnersTitle');
+    if(title){ title.setAttribute('tabindex', '-1'); title.focus({ preventScroll: true }); }
+  }
+  function showHome(targetId){
+    if(!partnersView || !homeMain){ return; }
+    partnersView.hidden = true;
+    homeMain.hidden = false;
+    if(targetId){
+      var el = document.getElementById(targetId);
+      if(el){ setTimeout(function(){ el.scrollIntoView(); }, 40); return; }
+    }
+    window.scrollTo(0, 0);
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if(!a){ return; }
+    var href = a.getAttribute('href');
+    if(href === '#partners'){
+      e.preventDefault();
+      showPartners();
+      try{ if(window.history && history.pushState){ history.pushState(null, '', '#partners'); } }catch(err){}
+    } else if(partnersView && !partnersView.hidden && href.length > 1){
+      e.preventDefault();
+      showHome(href.slice(1));
+      try{ if(window.history && history.pushState){ history.pushState(null, '', href); } }catch(err){}
+    }
+  });
+  window.addEventListener('hashchange', function(){
+    if(location.hash === '#partners'){ showPartners(); }
+    else if(partnersView && !partnersView.hidden){ showHome(location.hash ? location.hash.slice(1) : null); }
+  });
+  if(location.hash === '#partners'){ showPartners(); }
+</script>
 </body>
 </html>
