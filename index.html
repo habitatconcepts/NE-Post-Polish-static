@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="Mailbox installation across northern Rhode Island, nearby MA & northeastern CT. NE Post & Polish: fixed-price mailbox replacement, refresh & storm-recovery installs. USPS-compliant, old unit hauled away." />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Mailbox removal and installation across northern Rhode Island, nearby MA & northeastern CT. NE Post & Polish: fixed-price mailbox removal & installation. USPS-compliant, old unit hauled away." />
 <link rel="icon" href="favicon.ico" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <title>NE Post &amp; Polish — Mailbox Installation in Rhode Island</title>
@@ -25,7 +25,7 @@
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
   "name": "NE Post & Polish",
-  "description": "Mailbox installation, replacement, and storm-recovery installs. Fixed prices, installed to USPS guidelines, old unit hauled away.",
+  "description": "Mailbox removal and installation. Fixed prices, installed to USPS guidelines, old unit hauled away.",
   "telephone": "+1-401-696-6857",
   "email": "Nepostandpolish@gmail.com",
   "priceRange": "$200 - $899",
@@ -61,23 +61,13 @@
     --card-shadow:0 8px 24px rgba(18,46,33,.07);
     --photo-ratio:4/3; --photo-radius:12px;
     --shadow:0 10px 30px rgba(18,46,33,.10);
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#11150F; --surface:#1A1F1A; --surface-2:#22281F;
-      --ink:#EEF1E9; --muted:#A9B5A6; --line:#333B30;
-      --green:#2E6B4C; --green-deep:#0D2016; --green-soft:#1D2B20;
-      --copper:#D29A52; --copper-bright:#DFA95E;
-      --card-shadow:0 8px 24px rgba(0,0,0,.4);
-      --shadow:0 10px 30px rgba(0,0,0,.45);
-    }
+    color-scheme:light;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;font-size:var(--fs-body);line-height:1.6;-webkit-font-smoothing:antialiased}
   img{max-width:100%;display:block}
   a{color:var(--green)}
-  @media (prefers-color-scheme: dark){ a{color:var(--copper-bright)} }
   h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:600;line-height:1.12;margin:0}
   h1 em,h2 em{font-style:italic;color:var(--copper)}
   .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
@@ -100,7 +90,6 @@
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit}
   .btn-primary{background:var(--copper);color:#fff;border-color:var(--copper)}
   .btn-secondary{background:transparent;color:var(--ink);border-color:var(--ink)}
-  @media (prefers-color-scheme: dark){ .btn-secondary{border-color:var(--muted)} }
   .btn:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
   .stars{color:#D9930D;letter-spacing:2px;font-size:1.05rem}
 
@@ -175,7 +164,6 @@
   .svc p{margin:0 0 14px;color:var(--muted)}
   .svc .need{color:var(--ink);font-size:.95rem;margin:0}
   .svc .need strong{color:var(--green)}
-  @media (prefers-color-scheme: dark){ .svc .need strong{color:var(--copper-bright)} }
 
   /* Pricing */
   .price-grid{display:grid;gap:var(--sp-3)}
@@ -210,7 +198,6 @@
   .wheel-stage{position:relative;height:262px;perspective:950px;overflow:hidden;touch-action:pan-y;border:1px solid var(--line);border-radius:var(--card-radius);background:radial-gradient(ellipse 78% 62% at 50% 46%, var(--surface) 0%, var(--surface-2) 78%, var(--bg) 100%)}
   @media(max-width:560px){ .wheel-stage{height:238px} }
   .wheel-hub{position:absolute;left:50%;top:50%;width:218px;height:218px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 50% 42%, var(--surface) 0%, var(--surface-2) 58%, #CFC8B2 100%);border:1px solid var(--line);box-shadow:inset 0 0 0 10px rgba(30,70,52,.06), inset 0 0 0 26px rgba(30,70,52,.04), 0 8px 22px rgba(18,46,33,.10)}
-  @media (prefers-color-scheme: dark){ .wheel-hub{background:radial-gradient(circle at 50% 42%, #2A332A 0%, #20261F 58%, #141814 100%)} }
   .wheel-hub::after{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;transform:translate(-50%,-50%);border-radius:50%;background:var(--green);border:3px solid var(--surface);box-shadow:0 2px 6px rgba(18,46,33,.35)}
   .wheel-stage.detent .wheel-hub{animation:detent .22s ease}
   @keyframes detent{0%{transform:translate(-50%,-50%) scale(1)}40%{transform:translate(-50%,-50%) scale(.965)}100%{transform:translate(-50%,-50%) scale(1)}}
@@ -219,7 +206,6 @@
   .wheel-slot{position:absolute;left:50%;top:50%;width:var(--slotw);height:var(--sloth);margin-left:calc(var(--slotw) / -2);margin-top:calc(var(--sloth) / -2);appearance:none;text-align:center;background:var(--surface);border:2px solid var(--line);border-radius:var(--photo-radius);padding:0;overflow:hidden;cursor:pointer;font:inherit;color:var(--ink);display:flex;flex-direction:column;backface-visibility:hidden;-webkit-backface-visibility:hidden}
   .wheel-slot:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
   .slot-visual{height:104px;flex:0 0 auto;background:var(--green-soft);color:var(--green);display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
-  @media (prefers-color-scheme: dark){ .slot-visual{color:var(--copper-bright)} }
   .slot-visual svg{width:84px;height:66px;filter:drop-shadow(0 3px 3px rgba(18,46,33,.22))}
   .slot-visual img{width:100%;height:100%;object-fit:cover}
   .slot-name{flex:1;display:flex;align-items:center;justify-content:center;padding:10px 12px;font-weight:800;font-size:.94rem;line-height:1.3}
@@ -230,7 +216,6 @@
   .wheel-slot.is-front{border-color:var(--copper);box-shadow:0 16px 34px rgba(18,46,33,.22)}
   .wheel-nav{display:flex;align-items:center;gap:12px;margin-top:12px}
   .wheel-arrow{flex:0 0 auto;width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--surface);color:var(--green);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
-  @media (prefers-color-scheme: dark){ .wheel-arrow{color:var(--copper-bright)} }
   .wheel-arrow svg{width:22px;height:22px}
   .wheel-arrow:focus-visible,.wheel-dot:focus-visible{outline:3px solid var(--copper);outline-offset:2px}
   .wheel-arrow:active{transform:scale(.93)}
@@ -253,7 +238,6 @@
   .opt-example{margin:6px 0 0;padding:8px 10px;background:var(--surface-2);border:1px solid var(--line);border-radius:10px;font-size:.78rem;line-height:1.45;color:var(--muted)}
   .opt-example .ex-label{font-weight:800;font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;color:var(--copper);display:block;margin-bottom:1px}
   .opt-example a{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:2px;overflow-wrap:break-word}
-  @media (prefers-color-scheme: dark){ .opt-example a{color:var(--copper-bright)} }
   .store-footnote{text-align:center;color:var(--muted);font-size:.86rem;margin:2px auto 22px;max-width:640px}
   .picks-bar{background:var(--green-deep);color:#F2F0E6;border-radius:var(--card-radius);padding:22px;display:grid;gap:16px;margin-top:6px}
   @media(min-width:820px){ .picks-bar{grid-template-columns:1fr auto;align-items:center} }
@@ -638,7 +622,6 @@
      3) The footer lands on dark ink instead of green, anchoring the page.
      4) Desktop header holds one line: nothing in it wraps mid-phrase.   */
   :root{ --ink-panel:#1D2420; --mat-cream:#E6dec6; --footer-bg:#1D2420 }
-  @media (prefers-color-scheme: dark){ :root{ --ink-panel:#0D110D; --mat-cream:#2A2E24; --footer-bg:#0B0E0B } }
 
   /* 1 — Available Now: ink frame + deep-cream mat around each illustration */
   .tile-avail .card{border:1px solid var(--ink-panel)}
@@ -705,7 +688,7 @@
         <p class="kicker">Mailbox Installation — Northern RI · Nearby MA · Northeastern CT</p>
         <h1>Mailbox installed <em>right</em> — northern Rhode Island.</h1>
         <p class="sub">Standard $349 installed · Premium $470 installed. Fixed price in writing before we start — set to USPS spec: 41–45″ to the mail entry, 6–8″ back from the curb.</p>
-        <p class="sub2">Two minutes to book, one visit to fix, zero weekends lost to a mailbox project. We install, replace, and restore mailbox posts across northern Rhode Island, nearby Massachusetts, and northeastern Connecticut — and your Saturday stays yours.</p>
+        <p class="sub2">Two minutes to book, one visit to fix, zero weekends lost to a mailbox project. We remove the old mailbox post and install the new one, all across northern Rhode Island, nearby Massachusetts, and northeastern Connecticut — and your Saturday stays yours.</p>
         <ul class="ticks">
           <li>Firm, all-inclusive price before we schedule</li>
           <li>No estimator visit needed — send a photo and we quote</li>
@@ -766,7 +749,7 @@
           <li>Old unit removed and hauled away</li>
           <li>Open 24/7 — call or text anytime</li>
         </ul>
-      <p class="trust-line">We install, replace, and restore mailbox posts across northern Rhode Island, nearby Massachusetts, and northeastern Connecticut.</p>
+      <p class="trust-line">We remove old mailbox posts and install new ones across northern Rhode Island, nearby Massachusetts, and northeastern Connecticut.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="tel:+14016966857">Call (401) 696-6857</a>
         <a class="btn btn-primary" href="sms:+14016966857">Text a photo</a>
@@ -1441,17 +1424,17 @@
     <div class="tile-in">
       <div class="sec-head">
         <p class="kicker">What we do</p>
-        <h2>One specialty: <em>mailbox installation.</em> Three ways we fix it.</h2>
+        <h2>One specialty: <em>mailbox installation.</em> Three ways we do it.</h2>
       </div>
       <div class="trio">
         <article class="svc card-x">
-          <h3>Replace</h3>
-          <p>Full removal and replacement of broken, rusted, outdated, or damaged mailboxes. Old unit hauled away, new one set plumb.</p>
+          <h3>Remove &amp; Install New</h3>
+          <p>We take out broken, rusted, outdated, or damaged mailboxes and install a new one. Old unit hauled away, new one set plumb.</p>
           <p class="need"><strong>You need this if</strong> your post is leaning, rotted, or gone.</p>
         </article>
         <article class="svc card-x">
-          <h3>Recover</h3>
-          <p>Storm or vehicle damage? Priority re-set, done right and USPS-compliant, so your mail never misses a day.</p>
+          <h3>Storm &amp; Vehicle Damage</h3>
+          <p>Storm or vehicle damage? We take out what's left and install a new one — done right and USPS-compliant, so your mail never misses a day.</p>
           <p class="need"><strong>You need this if</strong> a plow or a storm took yours out.</p>
         </article>
         <article class="svc card-x">
@@ -1472,12 +1455,6 @@
       </div>
       <div class="work-strip" aria-label="Recent work — swipe sideways">
       <article class="work-card card-x">
-        <div class="photo-frame"><img src="assets/post-wood-crossarm.webp" alt="Finished wood crossarm mailbox post installed for Mike Pereira" loading="lazy" decoding="async" /></div>
-        <h3>Wood crossarm install — Mike Pereira</h3>
-        <p>Quoted from a photo, installed promptly, and the old unit hauled away — the job behind the 5-star Google review at the top of this page.</p>
-        <p class="stars" aria-label="5 out of 5 stars">★★★★★</p>
-      </article>
-      <article class="work-card card-x">
         <div class="ba-grid">
           <figure>
             <div class="photo-frame"><img src="assets/pereira-before.webp" alt="Before: the Pereiras' rusted mailbox on its failing old post" loading="lazy" decoding="async" /></div>
@@ -1494,12 +1471,6 @@
       </article>
       </div>
     </div>
-      <div class="area-strip">
-        <p><strong>Service area — mailbox installation across:</strong></p>
-        <p><strong>Rhode Island:</strong> Burrillville · Lincoln · Greenville · North Smithfield · Woonsocket</p>
-        <p><strong>Massachusetts:</strong> Douglas · Uxbridge · Northbridge · Bellingham</p>
-        <p><strong>Connecticut:</strong> Putnam · Brooklyn · Thompson · Danielson · Killingly</p>
-      </div>
   </section>
 
   <!-- 8. GET A QUOTE -->
@@ -1521,11 +1492,6 @@
           </div>
           <p style="margin:16px 0 0;color:var(--muted)">Email works too: <a href="mailto:Nepostandpolish@gmail.com">Nepostandpolish@gmail.com</a></p>
         </div>
-        <ol class="mini-steps">
-          <li class="card-x"><span class="n">1</span><div><strong>You send the details and a photo.</strong><p>Two minutes, right from your phone.</p></div></li>
-          <li class="card-x"><span class="n">2</span><div><strong>We reply with a firm, all-inclusive price.</strong><p>Fixed price before we schedule — no fluctuating quotes.</p></div></li>
-          <li class="card-x"><span class="n">3</span><div><strong>Pick a day — done in one visit.</strong><p>Installed within 3 days of booking, and you don't pay until it's standing straight.</p></div></li>
-        </ol>
       </div>
       <div class="card-x quote-form-card">
         <h3>Prefer a form? Request your quote here.</h3>
@@ -1555,8 +1521,8 @@
             <div class="field">
               <label for="q-service">What do you need?</label>
               <select id="q-service" name="Service">
-                <option>Full replacement</option>
-                <option>Refresh the look</option>
+                <option>Remove the old, install a new one</option>
+                <option>Install one I already bought</option>
                 <option>Storm or plow damage</option>
                 <option>Not sure</option>
               </select>
@@ -1764,7 +1730,7 @@
       </div>
       <div class="foot-meta">
         <p><strong style="color:#fff">What we do:</strong></p>
-        <p>Mailbox installation, replacement, and storm-recovery installs. Fixed prices, USPS-compliant, old unit hauled away.</p>
+        <p>Mailbox removal and installation. Fixed prices, USPS-compliant, old unit hauled away.</p>
         <p>We don't do gutters, fences, or odd jobs. We do mailboxes.</p>
       </div>
     </div>
